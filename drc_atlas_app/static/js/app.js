@@ -25,24 +25,31 @@ document.addEventListener('DOMContentLoaded', function() {
 function initMap() {
     map = L.map('map', { center: [-3.0, 24.0], zoom: 5 });
 
-    // Basemap: OpenStreetMap tiles with proper attribution
-    const osmLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
-        maxZoom: 6
-    }).addTo(map);
+    // Basemap: CARTO raster tiles (Voyager style). Requires a free CARTO Basemaps API key.
+    // Set CARTO_BASEMAPS_API_KEY environment variable before starting the Flask app.
+    // Get a free key at https://carto.com/basemaps/apikey/ (no account required).
+    const meta = document.querySelector('meta[name="carto-api-key"]');
+    const cartoKey = meta ? meta.getAttribute('content') : '';
 
-    // Tile error handler: show fallback message but keep province boundaries and markers usable
-    osmLayer.on('tileerror', function(err) {
-        console.warn('Tile load error:', err);
-        const mapDiv = document.getElementById('map');
-        if (!document.getElementById('tile-error-msg')) {
-            const msg = document.createElement('div');
-            msg.id = 'tile-error-msg';
-            msg.style.cssText = 'position:absolute; top:10px; left:10px; z-index:1000; background:#fff3cd; color:#856404; padding:10px; border:1px solid #ffeeba; border-radius:4px; font-size:13px; max-width:300px;';
-            msg.innerHTML = '<strong>Map tiles unavailable.</strong> Province boundaries and town markers still display. Basemap tiles may be temporarily unavailable from OpenStreetMap.';
-            mapDiv.appendChild(msg);
-        }
-    });
+    if (cartoKey) {
+        const cartoLayer = L.tileLayer(
+            'https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png?key=' + cartoKey,
+            {
+                attribution:
+                    '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, ' +
+                    '&copy; <a href="https://carto.com/attribution/" target="_blank" rel="noopener">CARTO</a>',
+                maxZoom: 18
+            }
+        ).addTo(map);
+
+        cartoLayer.on('tileerror', function(err) {
+            console.warn('CARTO tile load error:', err);
+            showBasemapError('CARTO basemap tiles could not be loaded. Verify your CARTO_BASEMAPS_API_KEY is set correctly.');
+        });
+    } else {
+        showBasemapError('No CARTO basemap API key configured. Set CARTO_BASEMAPS_API_KEY environment variable and restart the app. Get a free key at https://carto.com/basemaps/apikey/');
+    }
+}
 
     // Province boundary layer
     provinceLayer = L.geoJson(null, {
@@ -540,6 +547,18 @@ function escapeHtml(text) {
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#039;');
+}
+
+function showBasemapError(message) {
+    const mapDiv = document.getElementById('map');
+    if (!document.getElementById('basemap-error-msg')) {
+        const msg = document.createElement('div');
+        msg.id = 'basemap-error-msg';
+        msg.style.cssText = 'position:absolute; top:10px; left:10px; z-index:1000; background:#f8d7da; color:#721c24; padding:10px; border:1px solid #f5c6cb; border-radius:4px; font-size:13px; max-width:400px;';
+        msg.innerHTML = '<strong>Basemap unavailable.</strong> ' + escapeHtml(message) +
+            '<br>Province boundaries and town markers still display without a basemap.';
+        mapDiv.appendChild(msg);
+    }
 }
 
 function closeDetail() {

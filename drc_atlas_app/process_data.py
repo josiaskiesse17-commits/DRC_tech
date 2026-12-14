@@ -70,7 +70,7 @@ def classify_geo_precision(rec):
     elif gp == "National; urban/peri-urban/rural category":
         return "national_category"
     else:
-        return "national"
+        return "unclassified"
 
 def match_town_coords(town_name, province_name):
     """Match town name to known coordinates."""
@@ -92,9 +92,11 @@ def main():
     print(f"Loaded {len(evidence)} evidence records")
 
     national = []
+    national_excluded = []
     provinces = {}
     towns = []
     national_category = []
+    unclassified = []
 
     for rec in evidence:
         gclass = classify_geo_precision(rec)
@@ -109,16 +111,27 @@ def main():
                 provinces[prov] = []
             provinces[prov].append(rec)
         elif gclass == "national":
-            national.append(rec)
+            if rec["indicator_value"]:
+                national.append(rec)
+            else:
+                national_excluded.append(rec)
         elif gclass == "national_category":
             national_category.append(rec)
+        else:
+            unclassified.append(rec)
 
     print(f"National: {len(national)}")
+    print(f"National excluded (empty value): {len(national_excluded)}")
+    for r in national_excluded:
+        print(f'  Excluded: {r["record_id"]} val={r["indicator_value"]!r}')
     print(f"Provinces: {len(provinces)} -> {list(provinces.keys())}")
     print(f"Towns: {len(towns)}")
     for t in towns:
         print(f"  Town: {t['town']} ({t['province']}): lat={t['lat']}, lon={t['lon']}")
     print(f"National category: {len(national_category)}")
+    print(f"Unclassified: {len(unclassified)}")
+    for r in unclassified:
+        print(f'  Unclassified: {r["record_id"]} geo={r["geographic_precision"]!r} val={r["indicator_value"]!r}')
 
     with open(os.path.join(OUTPUT_DIR, "evidence_national.json"), "w", encoding="utf-8") as f:
         json.dump(national, f, indent=2, ensure_ascii=False)
@@ -128,6 +141,10 @@ def main():
         json.dump(towns, f, indent=2, ensure_ascii=False)
     with open(os.path.join(OUTPUT_DIR, "evidence_national_category.json"), "w", encoding="utf-8") as f:
         json.dump(national_category, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(OUTPUT_DIR, "evidence_national_excluded.json"), "w", encoding="utf-8") as f:
+        json.dump(national_excluded, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(OUTPUT_DIR, "evidence_unclassified.json"), "w", encoding="utf-8") as f:
+        json.dump(unclassified, f, indent=2, ensure_ascii=False)
 
     all_topics = sorted(set(r["topic"] for r in evidence))
     with open(os.path.join(OUTPUT_DIR, "topics.json"), "w", encoding="utf-8") as f:

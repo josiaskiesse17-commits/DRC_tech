@@ -10,6 +10,8 @@ app = Flask(__name__, template_folder="templates", static_folder="static")
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 
+CARTO_API_KEY = os.environ.get("CARTO_BASEMAPS_API_KEY", "")
+
 
 def load_json(filename):
     """Load JSON data from the data directory."""
@@ -72,7 +74,7 @@ def load_evidence_csv():
 @app.route("/")
 def index():
     """Serve the main atlas page."""
-    return render_template("index.html")
+    return render_template("index.html", carto_api_key=CARTO_API_KEY)
 
 
 @app.route("/methodology")

@@ -69,7 +69,7 @@ drc_atlas_app/
 | Evidence register | ARPTC, ITU, World Bank, GSMA, UN DESA, WIPO, Portulans, World Bank DE4A, GSMA, BCC, SNET, ACP, MRHE, World Bank, GSMA, ARPTC, World Bank, ITU, ARPTC, World Bank, ITU, ARPTC, World Bank | 2020-2026 | Various (see source citations) | All indicator data |
 | DRC Province Boundaries (ADM1) | geoBoundaries / HDX | 2017-2019 | ODC-ODbL | Province polygons on map |
 | DRC Major Cities | HDX / OCHA Field Information Services Section | 2018-09-06 | Public Domain / CC0 | City reference points |
-| OpenStreetMap tiles | OpenStreetMap contributors | Live | ODbL | Basemap |
+| CARTO basemap tiles (Voyager) | CARTO / basemaps.cartocdn.com | Live | Requires free API key | Basemap |
 | Leaflet.js | Leaflet contributors | 1.9.4 | BSD 2-Clause | Map library |
 
 ## Data Coverage
@@ -94,10 +94,10 @@ drc_atlas_app/
 ## External Dependencies (Runtime)
 
 - Leaflet.js 1.9.4 (unpkg.com)
-- OpenStreetMap tiles (tile.openstreetmap.org)
+- CARTO basemap tiles (basemaps.cartocdn.com) — requires free API key
 - Province boundary GeoJSON (served locally from `data/drc_provinces.geojson`)
 
-The atlas requires internet access for Leaflet.js and OpenStreetMap tiles. Province boundaries are served locally.
+The atlas requires internet access for Leaflet.js and CARTO basemap tiles. Province boundaries are served locally.
 
 ## Reproduction
 
