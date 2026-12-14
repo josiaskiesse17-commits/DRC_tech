@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Gaps — DRC Digital Technology Atlas</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="atlas-container">
+        <header class="atlas-header">
+            <h1>Data Gaps & Limitations</h1>
+            <p>What the evidence does not cover — and why</p>
+        </header>
+
+        <div class="atlas-body" style="flex-direction: column;">
+            <main class="right-panel" style="flex: 1; padding: 2rem; max-width: 1200px; margin: 0 auto;">
+                <h2>Inaccessible Sources</h2>
+                <p>The following sources could not be accessed during research. Their absence means specific data categories are missing from the atlas:</p>
+                <table>
+                    <tr><th>Source</th><th>Publisher</th><th>Expected Date</th><th>Issue</th><th>Data Potentially Lost</th></tr>
+                    <tr>
+                        <td>ARPTC Internet mobile & fixed observatory, S2-2023</td>
+                        <td>ARPTC</td>
+                        <td>October 2024 (expected)</td>
+                        <td>HTTP 404 — PDF not found</td>
+                        <td>Fixed broadband subscriptions, fixed internet penetration, town-level fixed data</td>
+                    </tr>
+                    <tr>
+                        <td>ARPTC T2-2026 mobile observatory report</td>
+                        <td>ARPTC</td>
+                        <td>~12 October 2026</td>
+                        <td>HTTP 404 — PDF not found; figures only via secondary sources</td>
+                        <td>Q2 2026 subscriptions, penetration, revenue, provincial data</td>
+                    </tr>
+                    <tr>
+                        <td>ITU Dakar UMC presentation (ARPTC contribution)</td>
+                        <td>ITU / ARPTC</td>
+                        <td>September 2026</td>
+                        <td>HTML error page — not downloadable</td>
+                        <td>ARPTC contribution to UMC discussion</td>
+                    </tr>
+                    <tr>
+                        <td>INS ICT publications</td>
+                        <td>INS (Institut National de la Statistique)</td>
+                        <td>Not available</td>
+                        <td>No ICT-specific indicators published; NADA microdata access restricted ("sur demande")</td>
+                        <td>Household survey microdata, ICT-specific statistics</td>
+                    </tr>
+                </table>
+
+                <h2>Geographic Coverage Limits</h2>
+                <table>
+                    <tr><th>Geographic Level</th><th>Records</th><th>Coverage</th><th>Limitation</th></tr>
+                    <tr>
+                        <td>National</td>
+                        <td>39 indicators</td>
+                        <td>Whole DRC</td>
+                        <td>No subnational variation</td>
+                    </tr>
+                    <tr>
+                        <td>Province</td>
+                        <td>6 provinces (6 indicators)</td>
+                        <td>Kinshasa, Haut-Katanga, Nord-Kivu, Lualaba, Tshuapa, Bas-Uele</td>
+                        <td>20 of 26 provinces have no verified indicator data</td>
+                    </tr>
+                    <tr>
+                        <td>Town / Site</td>
+                        <td>2 projects</td>
+                        <td>Kinshasa (Silikin Village), Goma (Tap and Pay)</td>
+                        <td>No town-level indicator data found in sources searched</td>
+                    </tr>
+                    <tr>
+                        <td>National; urban/peri-urban/rural</td>
+                        <td>3 indicators</td>
+                        <td>National with area categories</td>
+                        <td>Area-category aggregates, not town-level</td>
+                    </tr>
+                </table>
+
+                <h2>Conflicting Figures</h2>
+                <p>The following indicators have conflicting values across sources. They are kept separate and not averaged:</p>
+                <table>
+                    <tr><th>Indicator</th><th>Source A</th><th>Source B</th><th>Reason</th></tr>
+                    <tr>
+                        <td>Electricity access rate</td>
+                        <td>21.5% (ACP/Presidency, 2025)</td>
+                        <td>~22.1% (World Bank), 7.4% (ARE)</td>
+                        <td>Different denominators, methodologies, and reference years</td>
+                    </tr>
+                    <tr>
+                        <td>Mobile money agents</td>
+                        <td>4,570 (UNCDF, data to Dec 2022)</td>
+                        <td>722,801 registered / 47% active (BCC 2023)</td>
+                        <td>Different definitions, dates, and scopes</td>
+                    </tr>
+                    <tr>
+                        <td>National mobile subscriptions</td>
+                        <td>73,928,980 (ARPTC Tableau 1)</td>
+                        <td>74,079,901 (ARPTC Tableau 3 provincial sum)</td>
+                        <td>150,921 difference; unexplained by ARPTC</td>
+                    </tr>
+                </table>
+
+                <h2>What the Atlas Does Not Show</h2>
+                <ul>
+                    <li><strong>Town-level indicators:</strong> No source in the register provides town-level digital technology indicators (mobile penetration, internet use, etc. by town).</li>
+                    <li><strong>Fixed broadband data:</strong> Not available from any verified source.</li>
+                    <li><strong>Unique individuals vs. subscriptions:</strong> Mobile penetration counts SIMs, not people. Multiple SIMs per person are common.</li>
+                    <tr>
+                        <td>Coverage gap vs. usage gap:</td>
+                        <td>Coverage gap (32%) = population beyond mobile broadband range. Usage gap (~51%) = covered but not using.</td>
+                    </tr>
+                </ul>
+
+                <button onclick="window.location.href='/'">Return to Atlas</button>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRC Digital Technology Atlas</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="atlas-container">
+        <header class="atlas-header">
+            <h1>DRC Digital Technology Atlas</h1>
+            <p>Democratic Republic of the Congo — Verified evidence on digital infrastructure, access, affordability, and investment</p>
+        </header>
+
+        <div class="atlas-body">
+            <aside class="left-panel">
+                <nav class="filter-section">
+                    <h2>Filters</h2>
+                    <label>Topic area</label>
+                    <select id="topic-filter">
+                        <option value="">All topics</option>
+                    </select>
+                    <label>Evidence status</label>
+                    <select id="verification-filter">
+                        <option value="">All verification statuses</option>
+                    </select>
+                    <label>Geographic level</label>
+                    <select id="geo-filter">
+                        <option value="">All levels</option>
+                        <option value="National">National</option>
+                        <option value="Province">Province</option>
+                        <option value="Town">Town / Site</option>
+                    </select>
+                </nav>
+
+                <nav class="province-list">
+                    <h2>Provinces</h2>
+                    <p class="subtle">Click a province to view its indicators.</p>
+                    <div id="province-list-items"></div>
+                </nav>
+
+                <nav class="town-list">
+                    <h2>Town-Sited Projects</h2>
+                    <p class="subtle">Projects located at verified town locations.</p>
+                    <div id="town-list-items"></div>
+                </nav>
+
+                <nav class="city-list">
+                    <h2>Cities & Towns (Gazetteer)</h2>
+                    <p class="subtle">Geographic reference points only — not technology data.</p>
+                    <div id="city-list-items"></div>
+                </nav>
+
+                <nav class="help-section">
+                    <h2>Help</h2>
+                    <p class="subtle"><a href="/methodology">View methodology & data sources</a></p>
+                    <p class="subtle"><a href="/gaps">View data gaps</a></p>
+                </nav>
+            </aside>
+
+            <main class="right-panel">
+                <div id="map"></div>
+                <div class="detail-panel hidden" id="detail-panel">
+                    <div class="detail-header">
+                        <button class="close-detail" onclick="closeDetail()">&times;</span>
+                        <h2 id="detail-title"></h2>
+                    </div>
+                    <div class="detail-content" id="detail-content"></div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

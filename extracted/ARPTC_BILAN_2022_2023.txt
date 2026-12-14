@@ -1,0 +1,2977 @@
+
+--- PAGE 1 ---
+BILAN ANNUEL DES INDICATEURS 
+CLÉS DE LA TÉLÉPHONIE MOBILE 
+(2022-2023)
+Autorité de Régulation de la Poste
+et des Télécommunications du Congo
+République Démocratique du Congo
+Présidence de la République
+
+
+--- PAGE 3 ---
+3
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+TABLE DES MATIÈRES
+Chapitre I : Abonnement à la téléphonie mobile ....................................................................5
+1. Abonnement Téléphonie Mobile............................................................................................6
+1.1 TAUX DE PÉNÉTRATION GLOBAL .............................................................................10
+1.2. ABONNEMENT INTERNET MOBILE .......................................................................... 11
+1.3. TAUX DE PÉNÉTRATION ABONNEMENT INTERNET MOBILE................................ 15
+1.4. ABONNEMENT MONNAIE MOBILE ........................................................................... 16
+1.5. TAUX DE PÉNÉTRATION ABONNEMENT MONNAIE MOBILE ................................ 21
+Chapitre II : Chiffre d’affaires des services à la téléphonie mobile .......................................23
+2. Chiffre d’affaires Global en USD ...........................................................................................24
+2.1. ARPU GLOBAL ............................................................................................................. 27
+2.2. CHIFFRE D’AFFAIRES INTERNET MOBILE ...............................................................28
+2.3. ARPU INTERNET MOBILE .......................................................................................... 31
+2.4. CHIFFRE D’AFFAIRES DES OPÉRATEURS DE RÉSEAUX MOBILES (ORMS) SUR 
+COMMISSIONS PAYÉES PAR LES SFM ....................................................................... 32
+2.5. ARPU (COMMISSION ORM) ........................................................................................ 34
+2.6. CHIFFRE D’AFFAIRES DES SFM ................................................................................. 35
+2.7. ARPU (TRANSACTION SFM) .......................................................................................37
+Chapitre III : Trafic (voix & data) ..........................................................................................39
+3. Volume trafic voix ................................................................................................................40
+3.1. MOU (MINUTES OF USE : VOLUME MOYEN DE MINUTES PAR UTILISATEUR PAR 
+MOIS) ........................................................................................................................... 43
+3.2. VOLUME TRAFIC DATA ..............................................................................................44
+3.3. MBOU ........................................................................................................................... 47
+Chapitre IV : Prévisions marché 2024 ...................................................................................49
+4. Prévisions de l’évolution des marchés 2024-2027 ................................................................50
+ANNEXES ...............................................................................................................................59
+GLOSSAIRE .............................................................................................................................63
+Indicateurs définis par l’UIT ....................................................................................................64
+
+--- PAGE 5 ---
+5
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+CHAPITRE I : 
+ABONNEMENT À LA TÉLÉPHONIE MOBILE 
+
+--- PAGE 6 ---
+6
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+I. Abonnement Téléphonie Mobile
+• Vodacom s’impose comme leader incontesté et consolide sa position
+Dans le dynamique secteur des télécommunications de la République Démocratique du Congo, 
+l’année électorale de 2023 a été témoin de manœuvres stratégiques déterminantes. Voici une 
+analyse approfondie des données récentes :
+Vodacom, le géant du marché, a consolidé sa position dominante avec une hausse impressionnante 
+de 12,8% de sa clientèle, passant de 19,5 millions à 22 millions d’abonnés. Cette expansion a 
+boosté sa part de marché de 37% à 39%, reflétant ainsi la confiance accrue des consommateurs 
+envers la marque.
+Airtel, l’ambitieux challenger, a réussi à surpasser Orange, s’octroyant la deuxième place du 
+podium. Avec une augmentation remarquable de 15,7% de ses abonnés, soit le double de la 
+croissance globale du marché, Airtel a vu son nombre d’utilisateurs grimper de 13,9 millions à 
+16,1 millions. Cette performance est le résultat d’une stratégie commerciale offensive et d’une 
+amélioration significative de ses services, en particulier dans le secteur vital de la connectivité 
+internet.
+Orange, quant à elle, a trébuché, enregistrant une contraction de 4,4% de sa base d’abonnés, 
+qui est passée de 15,1 millions à 14,5 millions. Ce recul a entraîné la perte de sa précédente 
+deuxième place au profit d’Airtel, ce qui pourrait indiquer des faiblesses dans son offre de 
+services Internet et une difficulté à tirer parti des vulnérabilités de ses rivaux.
+Africell a également ressenti la pression, avec une diminution de 5,8% de ses abonnés, tombant 
+de 3,8 millions à 3,6 millions. Cette baisse pourrait être le signe d’une concurrence plus féroce 
+ou d’un changement dans les préférences des consommateurs, qui se sont peut-être tournés 
+vers des offres plus attractives durant une année électorale particulièrement animée.
+Globalement, le marché a connu une croissance de 7,26%, avec le nombre total d’abonnements 
+passant de 52,4 millions à 56,2 millions. Cette croissance robuste témoigne de la vitalité continue 
+du secteur des télécommunications, qui prospère malgré un contexte politique mouvementé et 
+des défis concurrentiels intenses.
+
+--- PAGE 7 ---
+7
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau 1 : évolution des abonnements entre 2022 et 2023 par opérateur 
+Abonnement annuel 
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 19 529 345 37,2% 22 035 784 39,2% 12,83%
+2 Airtel 13 934 147 26,6% 16 124 105 28,7% 15,72%
+3 Orange 15 169 420 28,9% 14 503 691 25,8% -4,39%
+4 Africell 3 828 030 7,3% 3 604 796 6,4% -5,83%
+Total abonnements 52 460 942 100,0% 56 268 376 100,0% 7,26%
+Fig. 1 : tendance des abonnements par service au cours de l’année 2023
+5 
+Tableau 1 : évolution des abonnements entre 2022 et 2023 par opérateur 
+Abonnement annuel  
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023 
+1 Vodacom  19 529 345 37,2% 22 035 784 39,2% 12,83% 
+2 Airtel  13 934 147 26,6% 16 124 105 28,7% 15,72% 
+3 Orange  15 169 420 28,9% 14 503 691 25,8% -4,39% 
+4 Africell 3 828 030 7,3% 3 604 796 6,4% -5,83% 
+Total abonnements 52 460 942 100,0% 56 268 376 100,0% 7,26% 
+Fig. 1 : tendance des abonnements par service au cours de l’année 2023 
+Source : ARPTC, via les déclarations des opérateurs 
+L’année 2023 a été témoin d’une évolution trimestrielle captivante dans le secteur des 
+télécommunications en République Démocratique du Congo, comme le révèle l’analyse des 
+trimestres dans le tableau-2 ci-dessous.  
+Africell a montré une stabilité relative avec un léger déclin vers la fin de l’année, passant de 
+3.564.179 abonnés au T1 à 3.604.796 au T4. Cette tendance suggère une lutte pour maintenir 
+sa clientèle dans un marché hautement compétitif sur une période électorale, qui est à son 
+désavantage au vu de sa faible couverture. 
+-5,83%
+15,72%
+-4,39%
+12,83%
+-10,00%
+-5,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+ -
+  5
+  10
+  15
+  20
+  25
+1 2 4
+Millions
+Abonnement annuel par opérateur
+2022
+ 2023
+3
+Variation 2022-2023
+Africell Airtel Orange Vodacom
+Source : ARPTC, via les déclarations des opérateurs
+L’année 2023 a été témoin d’une évolution trimestrielle captivante dans le secteur des 
+télécommunications en République Démocratique du Congo, comme le révèle l’analyse des 
+trimestres dans le tableau-2 ci-dessous. 
+Africell a montré une stabilité relative avec un léger déclin vers la fin de l’année, passant de 
+3.564.179 abonnés au T1 à 3.604.796 au T4. Cette tendance suggère une lutte pour maintenir 
+sa clientèle dans un marché hautement compétitif sur une période électorale, qui est à son 
+désavantage au vu de sa faible couverture.
+Airtel, le conquérant en ascension, a connu une croissance remarquable tout au long de l’année, 
+démarrant avec 14 763 426 abonnés et culminant à 16 303 007 au T3 avant de baisser un peu 
+pour enfin se stabiliser à 16 124 105 au T4. Cette performance pourrait être le résultat d’une 
+stratégie marketing efficace et d’une offre de services qui résonne bien avec les attentes des 
+consommateurs.
+
+--- PAGE 8 ---
+8
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Orange, avec des hauts et des bas, a commencé l’année avec 14 247 889 abonnés pour atteindre 
+un pic au T2 avec 14 836 612, puis a légèrement reculé pour finir l’année avec 14 503 691 
+abonnés. Ces fluctuations pourraient refléter une période de réajustement stratégique face à 
+une concurrence féroce.
+Vodacom, le leader inébranlable, a continué sur sa lancée, augmentant progressivement de  
+21 099 463 abonnés au T1 à 22 035 784 au T4. Cette croissance constante confirme la position 
+dominante de Vodacom sur le marché, probablement grâce à une qualité de service supérieure 
+et une couverture réseau étendue.
+Globalement, le marché a vu le nombre total d’abonnements passer de 53 674 957 au T1 à  
+56 268 376 au T4, indiquant une croissance saine et soutenue du secteur. Cette augmentation 
+de 2,6 millions d’abonnements illustre le potentiel de croissance et l’attrait continu des services 
+de télécommunication dans le pays.
+Tableau 2 : évolution des abonnements par opérateurs (trimestriel)
+Abonnement Trimestriel
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell                3 564 179                3 612 335                3 606 136                3 604 796 
+Airtel             14 763 426             15 408 021             16 303 007             16 124 105 
+Orange             14 247 889             14 836 612             14 405 572             14 503 691 
+Vodacom             21 099 463             21 925 011             21 868 669             22 035 784 
+Total abonnement             53 674 957             55 781 979             56 183 384             56 268 376 
+
+--- PAGE 9 ---
+9
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 2 : tendance trimestrielle des abonnements par opérateur au cours de l’année 2023
+7 
+ 
+Fig. 2 : tendance trimestrielle des abonnements par opérateur au cours de l’année 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+Fig. 3 : part de marché comparative par opérateur en 2022 et 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+3,56 3,61 3,61 3,60
+14,76 15,41 16,30 16,12
+14,25 14,84 14,41 14,50
+21,10 21,93 21,87 22,04
+ -
+  5
+  10
+  15
+  20
+  25
+T1-23 T2-23 T3-23 T4-23
+Nombre d'abonnements
+Millions
+Africell Airtel Orange Vodacom
+7,7%
+28,0%
+30,4%
+33,9%
+6,4%
+28,7%
+25,8%
+39,2%
+-1,27%
+0,70%
+-4,65%
+5,23%
+-6,00%
+-4,00%
+-2,00%
+0,00%
+2,00%
+4,00%
+6,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+45,00%
+Africell Airtel Orange Vodacom
+PPaarrtt  ddee  mmaarrcchhéé  ppaarr  ooppéérraatteeuurr  ((ttéélléépphhoonniiee  mmoobbiillee))      
+2022 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+Fig. 3 : part de marché comparative par opérateur en 2022 et 2023
+7 
+ 
+Fig. 2 : tendance trimestrielle des abonnements par opérateur au cours de l’année 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+Fig. 3 : part de marché comparative par opérateur en 2022 et 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+3,56 3,61 3,61 3,60
+14,76 15,41 16,30 16,12
+14,25 14,84 14,41 14,50
+21,10 21,93 21,87 22,04
+ -
+  5
+  10
+  15
+  20
+  25
+T1-23 T2-23 T3-23 T4-23
+Nombre d'abonnements
+Millions
+Africell Airtel Orange Vodacom
+7,7%
+28,0%
+30,4%
+33,9%
+6,4%
+28,7%
+25,8%
+39,2%
+-1,27%
+0,70%
+-4,65%
+5,23%
+-6,00%
+-4,00%
+-2,00%
+0,00%
+2,00%
+4,00%
+6,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+45,00%
+Africell Airtel Orange Vodacom
+PPaarrtt  ddee  mmaarrcchhéé  ppaarr  ooppéérraatteeuurr  ((ttéélléépphhoonniiee  mmoobbiillee))      
+2022
+ 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 10 ---
+10
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+1.1 Taux de pénétration global 
+• Un potentiel de croissance loin d’être consommé
+Sur une population de 92 248 200 en 2021 avec un taux de croissance de 3%, le taux de 
+pénétration de la téléphonie mobile en République démocratique du Congo (RDC) a connu une 
+augmentation significative, passant de 53% au dernier trimestre de 2021 à 55% en fin 2022 
+pour atteindre à 59% en fin 2023. Cette croissance est remarquable et montre une adoption 
+croissante de la téléphonie mobile parmi la population congolaise avec une pénétration très 
+forte des smartphones.
+Comparativement aux pays de la région, la RDC affiche un taux de pénétration en progression, 
+mais qui reste inférieur à certains de ses voisins. Par exemple, le Kenya, souvent cité comme un 
+leader dans l’adoption de la technologie mobile en Afrique, a un taux de pénétration de plus de 
+90%. L’Ouganda et la Tanzanie affichent également des taux élevés, avec respectivement 70% 
+et 83% en fin 2023.
+Ces différences régionales peuvent s’expliquer par divers facteurs, tels que les niveaux de revenu, 
+l’infrastructure de télécommunications, les politiques gouvernementales, et l’innovation dans 
+les services mobiles. La RDC, avec son vaste territoire et ses défis en matière d’infrastructure, a 
+néanmoins fait des progrès notables. L’augmentation continue du taux de pénétration indique 
+un potentiel de croissance significatif dans les années à venir.
+Fig. 4 : évolution des taux de pénétration globaux 
+8 
+1.1 Taux de pénétration global 
+ Un potentiel de croissance loin d’être consommé 
+Sur une population de 92 248 200 en 2021 avec un taux de croissance de 3%, le taux de 
+pénétration de la téléphonie mobile en République démocratique du Congo (RDC) a connu une 
+augmentation significative, passant de 53% au dernier trimestre de 2021 à 55% en fin 2022 pour 
+atteindre à 59% en fin 2023. Cette croissance est remarquable et montre une adoption 
+croissante de la téléphonie mobile parmi la population congolaise avec une pénétration très forte 
+des smartphones. 
+Comparativement aux pays de la région, la RDC affiche un taux de pénétration en progression, 
+mais qui reste inférieur à certains de ses voisins. Par exemple, le Kenya, souvent cité comme un 
+leader dans l’adoption de la technologie mobile en Afrique, a un taux de pénétration de plus de 
+90%. L’Ouganda et la Tanzanie affichent également des taux élevés, avec respectivement 70% et 
+83% en fin 2023. 
+Ces différences régionales peuvent s’expliquer par divers facteurs, tels que les niveaux de revenu, 
+l’infrastructure de télécommunications, les politiques gouvernementales, et l’innovation dans les 
+services mobiles. La RDC, avec son vaste territoire et ses défis en matière d’infrastructure, a 
+néanmoins fait des progrès notables. L’augmentation continue du taux de pénétration indique un 
+potentiel de croissance significatif dans les années à venir. 
+Fig. 4 : évolution des taux de pénétration globaux 
+Source : ARPTC, via les déclarations des opérateurs 
+55,10%
+59,10%
+53,00% 54,00% 55,00% 56,00% 57,00% 58,00% 59,00% 60,00%
+2022
+2023
+Taux de pénétration téléphonie mobile
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 11 ---
+11
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+1.2 Abonnement Internet Mobile
+• L’essor numérique en RDC : Une révolution silencieuse
+En un an, la République Démocratique du Congo a connu une révolution numérique silencieuse 
+mais significative. Les chiffres parlent d’eux-mêmes : une hausse globale de 15,6% des 
+abonnements Internet, avec un total passant de 25,9 millions à près de 30 millions. Cette 
+augmentation témoigne d’une soif de connectivité dans un pays en plein essor technologique.
+Africell, l’opérateur le plus dynamique, a vu ses abonnements bondir de 44,1%, passant de 
+537.189 à 774.139. Un véritable exploit qui souligne l’agilité et l’innovation de cet acteur 
+montant du marché congolais.
+Airtel, avec une croissance de 21,56%, continue de renforcer sa présence, en ajoutant près de 
+1,7 million de nouveaux abonnés à sa base déjà conséquente. Orange et Vodacom ne sont pas 
+en reste, avec des augmentations respectives de 12,5% et 11,6%, consolidant ainsi leur position 
+dans le paysage numérique de la RDC.
+Cette expansion rapide est le reflet d’une population de plus en plus connectée, désireuse 
+d’accéder à l’information, aux services en ligne et aux opportunités qu’offre le monde digital. 
+Elle est également le signe d’un marché de la télécommunication en pleine effervescence, 
+où la concurrence stimule l’innovation et l’amélioration des services.
+La RDC, avec cette progression fulgurante, s’inscrit comme un acteur clé de la transformation 
+numérique en Afrique. Un changement qui promet de remodeler l’économie, la société et la 
+culture dans les années à venir.
+Ces données sont un indicateur clé de la transformation numérique en cours en RDC et de son 
+potentiel de développement futur.
+Tableau 3 : évolution des abonnements entre 2022 et 2023 par opérateur 
+Abonnement Internet 
+Opérateurs 2022 2023 Variation 2022-2023
+Africell                       537 189                       774 139 44,11%
+Airtel                   8 000 188                   9 725 133 21,56%
+Orange                   7 834 303                   8 814 936 12,52%
+Vodacom                   9 563 420                10 669 864 11,57%
+Total abonnement                25 935 100                29 984 072 15,61%
+
+--- PAGE 12 ---
+12
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 5 : évolution des abonnements à l’Internet Mobile par opérateur entre 2022 et 2023
+10 
+ 
+Fig. 5 : évolution des abonnements à l’Internet Mobile par opérateur entre 2022 et 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ La RDC connectée : Une croissance robuste dans le secteur de l’Internet 
+L’analyse de la dynamique des abonnements trimestriels pour les opérateurs de téléphonie mobile 
+en République Démocratique du Congo révèle des tendances intéressantes.  
+En résumé, la RDC connaît une croissance soutenue dans le domaine des abonnements Internet, 
+avec chaque opérateur contribuant à sa manière à cette évolution. La concurrence entre les 
+opérateurs stimule l’innovation et profite aux utilisateurs, qui ont désormais plus d’options pour 
+rester connectés. 
+Dans le paysage numérique de la République Démocratique du Congo, les chiffres récents 
+révèlent une histoire de croissance et de compétition. En 2023, le nombre total d’abonnements 
+Internet a grimpé à 29.984.072, marquant une augmentation de 15,61% par rapport à l’année 
+précédente. 
+ 
+Vodacom : 
+ 
+Vodacom, le géant des télécommunications, bien que toujours en tête avec 10.669.864 
+abonnements, a vu sa part de marché (PDM) légèrement diminuer de 36,9% à 35,6%. Cette légère 
+baisse pourrait indiquer une concurrence accrue sur le marché. 
+Vodacom a montré une croissance molle en deçà de la croissance organique du marché similaire 
+à celle d’Orange. Le nombre d’abonnements a augmenté de manière constante, passant de 
+10.360.280 au premier trimestre (T1-23) à 10.669.864 au quatrième trimestre (T4-23), soit à 
+peine 3% d’écart. Malgré les difficultés d’accès au réseau des abonnés du 1er au 2 septembre 2023 
+qui a profité à ses concurrents, Vodacom reste un acteur majeur du marché avec une base 
+d’utilisateurs solide. 
+0,54
+8,00 7,83
+9,56
+0,77
+9,73
+8,81
+10,67
+44,11%
+21,56%
+12,52% 11,57%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+45,00%
+50,00%
+ -
+  2
+  4
+  6
+  8
+  10
+  12
+Africell Airtel Orange Vodacom
+Variation
+Nombre d'abonnements
+Millions
+2022
+ 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+• La RDC connectée : Une croissance robuste dans le secteur de l’Internet
+L’analyse de la dynamique des abonnements trimestriels pour les opérateurs de téléphonie 
+mobile en République Démocratique du Congo révèle des tendances intéressantes. 
+En résumé, la RDC connaît une croissance soutenue dans le domaine des abonnements Internet, 
+avec chaque opérateur contribuant à sa manière à cette évolution. La concurrence entre les 
+opérateurs stimule l’innovation et profite aux utilisateurs, qui ont désormais plus d’options 
+pour rester connectés.
+Dans le paysage numérique de la République Démocratique du Congo, les chiffres récents 
+révèlent une histoire de croissance et de compétition. En 2023, le nombre total d’abonnements 
+Internet a grimpé à 29.984.072, marquant une augmentation de 15,61% par rapport à l’année 
+précédente.
+Vodacom :
+Vodacom, le géant des télécommunications, bien que toujours en tête avec 10.669.864 
+abonnements, a vu sa part de marché (PDM) légèrement diminuer de 36,9% à 35,6%. Cette 
+légère baisse pourrait indiquer une concurrence accrue sur le marché.
+Vodacom a montré une croissance molle en deçà de la croissance organique du marché similaire 
+à celle d’Orange. Le nombre d’abonnements a augmenté de manière constante, passant de 
+10.360.280 au premier trimestre (T1-23) à 10.669.864 au quatrième trimestre (T4-23), soit 
+à peine 3% d’écart. Malgré les difficultés d’accès au réseau des abonnés du 1er au 2 septembre 
+
+--- PAGE 13 ---
+13
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+2023 qui a profité à ses concurrents, Vodacom reste un acteur majeur du marché avec une base 
+d’utilisateurs solide.
+Airtel :
+Airtel a également montré une croissance, bien que légèrement plus volatile. Le nombre 
+d’abonnements a atteint un sommet au deuxième trimestre (T2-23) avec 9.301.778, puis a 
+légèrement diminué au troisième trimestre (T3-23).
+Cependant, au quatrième trimestre (T4-23), Airtel a rebondi avec 9.725.133 abonnements, 
+montrant sa capacité à maintenir une base solide d’utilisateurs.
+Airtel, en deuxième position, a non seulement augmenté son nombre d’abonnements à 
+9.725.133, mais a également vu sa PDM grimper de 30,8% à 32,4%. Une preuve de sa stratégie 
+agressive et de sa capacité à attirer de nouveaux clients qui le rapproche dangereusement du 
+leader Vodacom.
+Orange :
+Orange se maintient, avec une croissance stable, et assure sa position avec 8.814.936 abonnements, 
+malgré une légère baisse de sa PDM de 30,2% à 29,4%. La marque reste un choix populaire 
+parmi les consommateurs congolais.
+Orange a connu une croissance plus modérée. Le nombre d’abonnements a augmenté 
+progressivement, passant de 8.271.663 au premier trimestre (T1-23) à 8.814.936 au quatrième 
+trimestre (T4-23).
+Bien qu’Orange ne soit pas le leader en termes de croissance, sa relative stabilité est un atout.
+Africell :
+Cependant, c’est Africell qui a connu la plus forte croissance en pourcentage mais pas en nombre 
+d’abonnements. Avec une augmentation spectaculaire de 44,11%, passant de 537.189 à 774.139 
+abonnements, Africell montre qu’il est un concurrent sérieux, prêt à bousculer le statu quo.
+Africell a connu une croissance constante tout au long de l’année. Le nombre d’abonnements a 
+augmenté de manière significative, passant de 593.119 au premier trimestre (T1-23) à 774.139 
+au quatrième trimestre (T4-23).
+Cette croissance régulière suggère une stratégie solide et une demande croissante pour les 
+services d’Africell.
+Total des abonnements :
+Le total des abonnements pour tous les opérateurs a augmenté de 28,2 millions au premier 
+trimestre (T1-23) à près de 30 millions au quatrième trimestre (T4-23).
+Cette croissance globale témoigne de l’expansion continue du secteur des télécommunications 
+en RDC.
+
+--- PAGE 14 ---
+14
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Cette dynamique, avec près de 16% de croissance, illustre un marché en pleine mutation, 
+où l’innovation et la qualité des services sont essentielles pour capturer l’attention des 
+consommateurs. La RDC, avec son appétit croissant pour l’Internet, est sur la voie rapide de la 
+transformation numérique.
+Tableau 4 : évolution des abonnements à l’Internet Mobile par opérateur
+Abonnement Internet 
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 9 563 420 36,9% 10 669 864 35,6% 11,57%
+2 Airtel 8 000 188 30,8% 9 725 133 32,4% 21,56%
+3 Orange 7 834 303 30,2% 8 814 936 29,4% 12,52%
+4 Africell 537 189 2,1% 774 139 2,6% 44,11%
+Total abonnements 25 935 100 100,0% 29 984 072 100,0% 15,61%
+Fig. 6 : tendance trimestrielle des abonnements Internet Mobile par opérateur au cours de  
+l’année 2023
+12 
+ 
+Tableau 4 : évolution des abonnements à l’Internet Mobile par opérateur 
+ 
+ Abonnement Internet    
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023 
+1 Vodacom  9 563 420 36,9% 10 669 864 35,6% 11,57% 
+2 Airtel  8 000 188 30,8% 9 725 133 32,4% 21,56% 
+3 Orange  7 834 303 30,2% 8 814 936 29,4% 12,52% 
+4 Africell 537 189 2,1% 774 139 2,6% 44,11% 
+ Total abonnements 25 935 100 100,0% 29 984 072 100,0% 15,61% 
+ 
+       
+Fig. 6 : tendance trimestrielle des abonnements Internet Mobile par opérateur au cours de 
+l’année 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+T1-23 T2-23 T3-23 T4-23
+Africell 593 119 626 934 712 398 774 139
+Airtel 8963 409 9301 778 8482 447 9725 133
+Orange 8271 663 9073 148 8934 494 8814 936
+Vodacom 10360 280 10315 087 10786 805 10669 864
+0,59 0,63 0,71 0,77
+8,96
+9,30 8,48 9,73
+8,27
+9,07 8,93 8,81
+10,36 10,32 10,79 10,67
+ -
+  2
+  4
+  6
+  8
+  10
+  12Millions
+Africell Airtel Orange Vodacom
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 15 ---
+15
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 7 : part de marché du total des abonnements Internet Mobile par opérateur
+13 
+ 
+Fig. 7 : part de marché du total des abonnements Internet Mobile par opérateur 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+1.3. Taux de pénétration abonnement Internet Mobile 
+ 
+ Un taux de pénétration qui prend 4 points 
+ 
+Dans le paysage des télécommunications de la République Démocratique du Congo (RDC), 
+l’année électorale 2023 a été marquée par des évolutions significatives du taux de pénétration de 
+l’internet mobile. Passant de 27,2% en 2022 à 31,4% en 2023, cette augmentation de 4,2 points 
+de pourcentage témoigne de l’adoption croissante de l’internet mobile parmi la population 
+congolaise. 
+ 
+Cependant, la RDC doit relever des défis persistants, notamment la couverture limitée en dehors 
+des grandes villes et la nécessité de réduire la fracture numérique. Comparativement à d’autres 
+pays de la région, la RDC affiche des progrès significatifs, mais elle reste en deçà de certains de 
+ses voisins. Par exemple, le Kenya, la Tanzanie et l’Ouganda ont largement dépassé les 70% de 
+taux de pénétration de l’internet mobile. 
+ 
+Cette progression est le fruit d’une combinaison de facteurs. Tout d’abord, l’amélioration de 
+l’infrastructure réseau a permis d’étendre la connectivité dans certaines zones. Ensuite, la baisse 
+des coûts des services de données a rendu l’internet mobile plus accessible. De plus, 
+l’augmentation de la disponibilité des smartphones à des prix abordables a joué un rôle clé dans 
+cette croissance. 
+ 
+2,07%
+30,85% 30,21%
+36,87%
+2,58%
+32,43%
+29,40%
+35,59%
+0,51%
+1,58%
+-0,81%
+-1,28%
+-1,50%
+-1,00%
+-0,50%
+0,00%
+0,50%
+1,00%
+1,50%
+2,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+PPaarrtt  ddee  mmaarrcchhéé  ppaarr  ooppéérraatteeuurr  ((iinntteerrnneett  mmoobbiillee))
+2022
+ 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+1.3 Taux de pénétration abonnement Internet Mobile
+• Un taux de pénétration qui prend 4 points
+Dans le paysage des télécommunications de la République Démocratique du Congo (RDC), 
+l’année électorale 2023 a été marquée par des évolutions significatives du taux de pénétration de 
+l’internet mobile. Passant de 27,2% en 2022 à 31,4% en 2023, cette augmentation de 4,2 points 
+de pourcentage témoigne de l’adoption croissante de l’internet mobile parmi la population 
+congolaise.
+Cependant, la RDC doit relever des défis persistants, notamment la couverture limitée en dehors 
+des grandes villes et la nécessité de réduire la fracture numérique. Comparativement à d’autres 
+pays de la région, la RDC affiche des progrès significatifs, mais elle reste en deçà de certains de 
+ses voisins. Par exemple, le Kenya, la Tanzanie et l’Ouganda ont largement dépassé les 70% de 
+taux de pénétration de l’internet mobile.
+Cette progression est le fruit d’une combinaison de facteurs. Tout d’abord, l’amélioration de 
+l’infrastructure réseau a permis d’étendre la connectivité dans certaines zones. Ensuite, la 
+baisse des coûts des services de données a rendu l’internet mobile plus accessible. De plus, 
+l’augmentation de la disponibilité des smartphones à des prix abordables a joué un rôle clé dans 
+cette croissance.
+L’expansion des services numériques et des applications mobiles a également stimulé la demande 
+d’accès à internet via les appareils mobiles. Cette dynamique s’inscrit dans un contexte où le 
+marché n’est pas encore saturé, avec un taux de pénétration mobile global stagnant à 59%. Cela 
+signifie qu’il existe encore un potentiel considérable pour une expansion future.
+
+--- PAGE 16 ---
+16
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+En somme, le taux de pénétration croissant de l’internet mobile en RDC est un indicateur 
+positif pour le développement numérique du pays. Il ouvre des opportunités pour l’innovation, 
+l’éducation et l’inclusion financière grâce à l’accès aux services en ligne.
+Fig. 8 : évolution des taux de pénétration Internet Mobile
+14 
+ 
+L’expansion des services numériques et des applications mobiles a également stimulé la 
+demande d’accès à internet via les appareils mobiles. Cette dynamique s’inscrit dans un contexte 
+où le marché n’est pas encore saturé, avec un taux de pénétration mobile global stagnant à 59%. 
+Cela signifie qu’il existe encore un potentiel considérable pour une expansion future. 
+ 
+En somme, le taux de pénétration croissant de l’internet mobile en RDC est un indicateur positif 
+pour le développement numérique du pays. Il ouvre des opportunités pour l’innovation, l’éducation 
+et l’inclusion financière grâce à l’accès aux services en ligne. 
+ 
+ 
+      Fig. 8 : évolution des taux de pénétration Internet Mobile 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+1.4. Abonnement Monnaie Mobile  
+ 
+L’analyse du tableau des abonnements à la monnaie mobile pour les quatre (4) opérateurs mobiles 
+révèle plusieurs tendances et dynamiques du marché, ainsi que des différences dans leurs 
+stratégies et performances. 
+ 
+Vodacom, le leader, prend plus de la moitié du marché (51%) avec la marque Mpesa, ce qui est 
+un record. Pionnier en Afrique de la monnaie mobile, Vodacom a une longueur d’avance en termes 
+d’expérience et de notoriété grâce à son service Mpesa au Kenya et attire les clients à forte valeur 
+ajoutée. L’opérateur a doublé ses abonnés de 5,5 millions en 2022 à 11,5 millions en 2023. 
+L’approche marketing qui donne une synergie entre les différents services de l’opérateur renforce 
+son réseau qui ne cesse de s’étendre et qui profite de la dynamique d’acquisition de nouveaux 
+27,24%
+31,49%
+25,00% 26,00% 27,00% 28,00% 29,00% 30,00% 31,00% 32,00%
+2022
+2023
+TTaauuxx  ddee  ppéénnééttrraattiioonn  ((IInntteerrnneett  MMoobbiillee))
+Source : ARPTC, via les déclarations des opérateurs
+1.4 Abonnement Monnaie Mobile 
+L’analyse du tableau des abonnements à la monnaie mobile pour les quatre (4) opérateurs 
+mobiles révèle plusieurs tendances et dynamiques du marché, ainsi que des différences dans 
+leurs stratégies et performances.
+Vodacom, le leader, prend plus de la moitié du marché (51%) avec la marque Mpesa, ce qui 
+est un record. Pionnier en Afrique de la monnaie mobile, Vodacom a une longueur d’avance en 
+termes d’expérience et de notoriété grâce à son service Mpesa au Kenya et attire les clients à 
+forte valeur ajoutée. L’opérateur a doublé ses abonnés de 5,5 millions en 2022 à 11,5 millions en 
+2023. L’approche marketing qui donne une synergie entre les différents services de l’opérateur 
+renforce son réseau qui ne cesse de s’étendre et qui profite de la dynamique d’acquisition de 
+nouveaux clients GSM dont la majorité est motivé par l’écosystème Mpesa dont le réseau ne 
+cesse de s’étendre.
+Airtel reste le challenger avec 28% et perd 4 points malgré une croissance de 40,3%, ce qui est 
+une gageure. La distance devient Abyssale avec le leader Vodacom, car elle a été multipliée par 
+4,7 en volume d’abonnés. L’écart qui était de 1,2 millions en 2022 est passée à 4,7 millions. 
+Bien qu’Airtel soit le deuxième opérateur en termes de part de marché, sa présence en termes 
+de communication est plus timide malgré une forte présence sur le terrain.
+
+--- PAGE 17 ---
+17
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Orange est le 3ème opérateur sur le marché, malgré la perte de 7pts de parts de marché. En 2022, 
+Orange avait 3.836.881 abonnements avec une part de marché de 27,7 %. En 2023, l’opérateur 
+français enregistre 20% des parts du marché, malgré une forte croissance de près de 24% sur 
+un marché qui a fait près de 3 fois sa croissance. Il faut dire que la course des leaders essouffle 
+le bas du tableau.
+Africell, le petit opérateur en termes du nombre d’abonnements, malgré une forte croissance 
+à deux chiffres de 23,4%, enregistre la plus faible progression du marché. Sa part de marché 
+reste très insignifiante et bien en dessous de 1%.
+Ces données fournissent un aperçu des dynamiques du marché de la monnaie mobile en 
+RDC, montrant quels opérateurs gagnent des parts de marché et à quelle vitesse le marché se 
+développe dans l’ensemble. Nous pouvons anticiper une concentration encore plus forte à venir 
+de ce marché dont l’interopérabilité réelle tarde à venir au profit des réseaux les plus abondants 
+en termes de volume de transactions et d’abonnées. En économie monétaire « la mauvaise 
+monnaie chasse la bonne », on pourrait paraphraser pour dire que sur le marché de la monnaie 
+mobile, les réseaux les plus larges chassent les plus petits.
+Tableau 5 : évolution des abonnements Monnaie Mobile entre 2022 et 2023 par opérateur 
+Abonnement Monnaie mobile  
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 5 540 856 40,08% 11 505 911 51,86% 107,66%
+2 Airtel 4 419 846 31,97% 6 200 486 27,95% 40,29%
+3 Orange 3 836 881 27,75% 4 443 053 20,03% 15,80%
+4 Africell 28 299 0,20% 34 914 0,16% 23,38%
+5 Total abonnements 13 825 882 100,00% 22 184 364 100,00% 60,46%
+
+--- PAGE 18 ---
+18
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 9 : comparaison des tendances des abonnements à la Monnaie Mobile par opérateur 
+entre l’année 2022 et 2023
+16 
+ 
+Fig. 9 : comparaison des tendances des abonnements à la Monnaie Mobile par opérateur entre 
+l’année 2022 et 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+Tableau 6 : évolution trimestrielle des abonnements à la Monnaie Mobile par opérateur  
+Abonnement Monnaie mobile  
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell 33 453 53 656 45 839 34 914 
+Airtel  4 581 127 5 365 175 5 820 596 6 200 486 
+Orange  4 225 627 4 768 978 4 757 806 4 443 053 
+Vodacom  9 366 426 10 104 851 11 051 653 11 505 911 
+Total abonnement 18 206 633 20 292 660 21 675 894 22 184 364 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,03
+4,42
+3,84
+5,54
+0,03
+6,20
+4,44
+11,51
+23,38%
+40,29%
+15,80%
+107,66%
+0,00%
+20,00%
+40,00%
+60,00%
+80,00%
+100,00%
+120,00%
+ -
+  2
+  4
+  6
+  8
+  10
+  12
+  14
+Africell Airtel Orange Vodacom
+Variation
+Nombre d'abonnements
+Millions
+AAbboonnnneemmeenntt  aannnnuueell  MMoonnnnaaiiee  MMoobbiillee
+2022
+ 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+Tableau 6 : évolution trimestrielle des abonnements à la Monnaie Mobile par opérateur 
+Abonnement Monnaie mobile 
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell 33 453 53 656 45 839 34 914
+Airtel 4 581 127 5 365 175 5 820 596 6 200 486
+Orange 4 225 627 4 768 978 4 757 806 4 443 053
+Vodacom 9 366 426 10 104 851 11 051 653 11 505 911
+Total abonnement 18 206 633 20 292 660 21 675 894 22 184 364
+
+--- PAGE 19 ---
+19
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 10 : tendance trimestrielle des abonnements Monnaie Mobile par opérateur au cours 
+de l’année 2023
+17 
+ 
+Fig. 10 : tendance trimestrielle des abonnements Monnaie Mobile par opérateur au cours de 
+l’année 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+Fig. 11 : parts de marché comparatifs du total des abonnements Monnaie Mobile par opérateur 
+  
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+0,03 0,05 0,05 0,03
+4,58
+5,37 5,82 6,20
+4,23
+4,77 4,76 4,44
+9,37
+10,10
+11,05 11,51
+ -
+  2
+  4
+  6
+  8
+  10
+  12
+  14
+T1-23 T2-23 T3-23 T4-23
+Nombre d'abonnements
+Millions
+Africell Airtel Orange Vodacom
+0,20%
+31,97%
+27,75%
+40,08%
+0,16%
+27,95%
+20,03%
+51,86%
+-0,04%
+-4,02% -7,72%
+11,78%
+-10,00%
+-5,00%
+0,00%
+5,00%
+10,00%
+15,00%
+0,00%
+10,00%
+20,00%
+30,00%
+40,00%
+50,00%
+60,00%
+Africell Airtel Orange Vodacom
+Variation
+Parts de marché
+2022 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+Fig. 11  : parts de marché comparatifs du total des abonnements Monnaie Mobile par 
+opérateur 
+ 
+17 
+ 
+Fig. 10 : tendance trimestrielle des abonnements Monnaie Mobile par opérateur au cours de 
+l’année 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+Fig. 11 : parts de marché comparatifs du total des abonnements Monnaie Mobile par opérateur 
+  
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+0,03 0,05 0,05 0,03
+4,58
+5,37 5,82 6,20
+4,23
+4,77 4,76 4,44
+9,37
+10,10
+11,05 11,51
+ -
+  2
+  4
+  6
+  8
+  10
+  12
+  14
+T1-23 T2-23 T3-23 T4-23
+Nombre d'abonnements
+Millions
+Africell Airtel Orange Vodacom
+0,20%
+31,97%
+27,75%
+40,08%
+0,16%
+27,95%
+20,03%
+51,86%
+-0,04%
+-4,02% -7,72%
+11,78%
+-10,00%
+-5,00%
+0,00%
+5,00%
+10,00%
+15,00%
+0,00%
+10,00%
+20,00%
+30,00%
+40,00%
+50,00%
+60,00%
+Africell Airtel Orange Vodacom
+Variation
+Parts de marché
+2022
+ 2023 Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 20 ---
+20
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Comparaison entre l’Afrique de l’Ouest et l’Afrique de l’Est dans le domaine de la monnaie 
+mobile
+De manière plus élargie, le marché de la monnaie mobile en Afrique subsaharienne est en 
+constante évolution, avec des performances contrastées entre l’Afrique de l’Ouest, l’Afrique de 
+l’Est et l’Afrique Centrale, Selon le rapport GSMA ‘’ Le point sur le secteur : les services de mobile 
+money dans le monde rapport 2024’’ publié en 2024, en voici quelques points de comparaison sur 
+les chiffres de l’année 2023 :
+Fig. 12  : parts de marché comparatives du total des abonnements Monnaie Mobile par 
+opérateur
+18 
+ 
+ 
+Comparaison entre l’Afrique de l’Ouest et l’Afrique de l’Est dans le domaine de 
+la monnaie mobile 
+ 
+De manière plus élargie, le marché de la monnaie mobile en Afrique subsaharienne est en 
+constante évolution, avec des performances contrastées entre l’Afrique de l’Ouest, l’Afrique de 
+l’Est et l’Afrique Centrale, Selon le rapport GSMA ‘’ Le point sur le secteur : les services de mobile 
+money dans le monde rapport 2024’’ publié en 2024, en voici quelques points de comparaison sur 
+les chiffres de l’année 2023 : 
+ 
+Fig. 12 : parts de marché comparatives du total des abonnements Monnaie Mobile par opérateur 
+ 
+ 
+Nombre de comptes enregistrés : 
+ 
+L’Afrique de l’Est affiche un nombre supérieur de comptes enregistrés, avec 372 millions.          Cela 
+témoigne de l’engouement pour les services financiers mobiles dans cette région. 
+ 
+En revanche, l’Afrique de l’Ouest compte 356 millions de comptes enregistrés. Bien que 
+légèrement inférieur à l’Afrique de l’Est, ce chiffre reste impressionnant et indique également une 
+forte adoption de la monnaie mobile. 
+ 
+Comparativement à l’Afrique Centrale, sous-région de la RDC où l’on compte 83 millions en fin 
+2023, les deux autres sous-régions sont relativement bien avancées en termes de nombre compte 
+enregistrés sur les services de monnaie mobile. 
+ 
+ 
+ 
+372 356
+83
+16%
+23%
+19%
+0%
+5%
+10%
+15%
+20%
+25%
+0
+50
+100
+150
+200
+250
+300
+350
+400
+Afrique de l'Est Afrique de l'Ouest Afrique Centrale
+Taux de croissance 
+Nombre de comptes enregistrés
+Millions
+Nombre de compte enregistré
+ Taux de croissance
+Nombre de comptes enregistrés :
+L’Afrique de l’Est affiche un nombre supérieur de comptes enregistrés, avec 372 millions.          Cela 
+témoigne de l’engouement pour les services financiers mobiles dans cette région.
+En revanche, l’Afrique de l’Ouest compte 356 millions de comptes enregistrés. Bien que 
+légèrement inférieur à l’Afrique de l’Est, ce chiffre reste impressionnant et indique également 
+une forte adoption de la monnaie mobile.
+Comparativement à l’Afrique Centrale, sous-région de la RDC où l’on compte 83 millions en 
+fin 2023, les deux autres sous-régions sont relativement bien avancées en termes de nombre 
+compte enregistrés sur les services de monnaie mobile.
+Croissance :
+L’analyse des taux de croissance révèle que l’Afrique de l’Ouest connaît une croissance plus rapide 
+en termes d’adoption de la monnaie mobile. Les facteurs qui contribuent à cette dynamique 
+peuvent inclure des campagnes de sensibilisation, des investissements dans les infrastructures 
+et une demande croissante des utilisateurs.
+
+--- PAGE 21 ---
+21
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+En résumé, l’Afrique subsaharienne est un acteur majeur dans le domaine de la monnaie mobile. 
+Chaque région a ses spécificités, mais l’ensemble du continent continue de progresser vers une 
+inclusion financière accrue grâce à ces services innovants et accessibles.
+1.5 Taux de pénétration abonnement Monnaie Mobile
+Le taux de pénétration de la monnaie mobile en République Démocratique du Congo (RDC) 
+a connu une augmentation significative, passant de 14,5 % en 2022 à 23,3 % en 2023. Cette 
+croissance témoigne de l’adoption croissante des services de monnaie mobile dans le pays.
+Comparons ce taux avec la situation dans la région de l’Afrique centrale :
+Le Cameroun, en tête de la région, affiche un taux de pénétration du mobile money d’environ 
+15 %. D’autres pays de la région, tels que la République du Congo et le Tchad, ont des taux de 
+pénétration encore plus bas, autour de 6 %.
+En comparaison, l’Afrique de l’Est (comme le Kenya) et l’Afrique de l’Ouest (comme le Ghana) 
+ont connu une adoption plus rapide de la monnaie mobile, avec des taux de pénétration plus 
+élevés.
+En résumé, bien que la RDC ait fait des progrès significatifs, elle reste en retard par rapport à 
+d’autres régions africaines en termes de taux de pénétration de la monnaie mobile. Cependant, 
+la croissance continue dans le pays est encourageante pour l’inclusion financière et le 
+développement économique.
+En effet, à l’horizon 2030, les prévisions de taux de pénétration de la monnaie mobile sont 
+évaluées à 50% pour l’Afrique Subsaharienne et 70% dans le monde.
+Fig. 13 : évolution des taux de pénétration Monnaie Mobile
+20 
+ 
+      Fig. 13 : évolution des taux de pénétration Monnaie Mobile 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+14,52%
+23,30%
+0,00% 5,00% 10,00% 15,00% 20,00% 25,00%
+2022
+2023
+TTaauuxx  ddee  ppéénnééttrraattiioonn  MMoonnnnaaiiee  mmoobbiillee
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 22 ---
+22
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+
+--- PAGE 23 ---
+23
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+CHAPITRE II :  
+CHIFFRE D’AFFAIRES DES SERVICES À  
+LA TÉLÉPHONIE MOBILE
+
+--- PAGE 24 ---
+24
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+II. Chiffre d’affaires Global en USD
+L’analyse du chiffre d’affaires des opérateurs GSM doit prendre également en compte la relation 
+financière entre les opérateurs et leurs filiales de monnaie mobile. Le chiffre d’affaires représente 
+le revenu généré par les services GSM combinée à l’utilisation des réseaux GSM par ces filiales. 
+Par exemple, Vodacom et Mpesa sont deux entités distinctes au sein du même groupe, et 
+Vodacom perçoit des revenus pour l’utilisation de son réseau par Mpesa.
+Lorsqu’on observe le tableau du chiffre d’affaires global en USD pour les quatre (4) opérateurs, 
+on remarque que :
+ - Vodacom a vu son chiffre d’affaires diminuer de -8,50%, malgré sa position de leader 
+sur le marché de la monnaie mobile avec Mpesa.
+ - Airtel a connu une augmentation de 2,90% de son chiffre d’affaires, ce qui pourrait 
+indiquer une meilleure valorisation de l’utilisation de son réseau par sa filiale de monnaie 
+mobile.
+ - Orange a subi une légère baisse de -0,90%, mais il est possible qu’il bénéficie d’une 
+meilleure rémunération interne pour l’emploi de sa plateforme par sa filiale de monnaie 
+mobile, ce qui pourrait expliquer pourquoi sa part de marché a légèrement augmenté.
+ - Africell a connu la plus grande baisse avec -14,20%, ce qui soulève des questions sur 
+l’efficacité de ses accords internes et la valorisation de ses services.
+La comparaison entre le nombre d’abonnés et le revenu généré peut parfois interpeller, car elle 
+révèle l’efficacité avec laquelle les opérateurs monétisent l’accès à leurs réseaux. Cela met en 
+lumière l’importance des stratégies de tarification et des accords internes dans la performance 
+financière globale des opérateurs GSM.
+Tableau 7 : évolution du Chiffre d’affaires entre 2022 et 2023
+Chiffre d’affaires Global en USD
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 714 226 428 34,80% 620 853 869 32,30% -13,07%
+2 Airtel 688 083 463 33,53% 689 115 231 35,85% 0,15%
+3 Orange 550 268 470 26,81% 529 118 803 27,53% -3,84%
+4 Africell 99 730 334 4,86% 83 115 533 4,32% -16,66%
+Total 2 052 308 695 100,00% 1 922 203 435 100,00% -6,34%
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 25 ---
+25
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 14 : évolution des chiffres d’affaires globaux entre l’année 2022 et 2023Fig. 14 
+  
+3. 
+Tableau 8 :  
+Chiffre d'affaires par trimestre global et par opérateur (en USD) 
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell 21 242 589            20 961 137             20 666 732             20 245 075  
+Airtel  161 628 570         173 491 441          175 846 797          178 148 423  
+Orange  128 486 782         132 950 424          134 905 858          132 775 739  
+Vodacom  147 294 629         155 207 937          155 519 654          162 831 649  
+Total  458 652 569         482 610 939          486 939 041          494 000 886  
+99,7
+688,1
+550,3
+714,2
+83,1
+689,1
+529,1
+620,9
+-16,7%
+0,1%
+-3,8%
+-13,1%
+-18,0%
+-16,0%
+-14,0%
+-12,0%
+-10,0%
+-8,0%
+-6,0%
+-4,0%
+-2,0%
+0,0%
+2,0%
+ -
+ 100
+ 200
+ 300
+ 400
+ 500
+ 600
+ 700
+ 800
+Africell Airtel Orange Vodacom
+Variation
+Chiffres d'affaires en USD
+Millions
+Chiffre d'affaire Global  2022 Chiffre d'affaire Global  2023
+Chiffre d'affaire Global  Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+Tableau 8 : tendance trimestrielle du chiffre d’affaires global et par opérateur 
+Chiffre d’affaires par trimestre global et par opérateur (en USD)
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell 21 242 589            20 961 137            20 666 732            20 245 075 
+Airtel 161 628 570         173 491 441         175 846 797         178 148 423 
+Orange 128 486 782         132 950 424         134 905 858         132 775 739 
+Vodacom 147 294 629         155 207 937         155 519 654         162 831 649 
+Total 458 652 569         482 610 939         486 939 041         494 000 886 
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 26 ---
+26
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 15 : tendance trimestrielle du chiffre d’affaires global et par opérateur 
+ 
+Fig. 15  
+ 
+ 
+       Fig. 16 : 
+21,24 20,96 20,67 20,25
+161,63
+173,49 175,85 178,15
+128,49 132,95 134,91 132,78
+147,29 155,21 155,52 162,83
+ -
+ 20
+ 40
+ 60
+ 80
+ 100
+ 120
+ 140
+ 160
+ 180
+ 200
+T1-23 T2-23 T3-23 T4-23
+Chiffres d'affaires en USD
+Millions
+Africell Airtel Orange Vodacom
+Source : ARPTC, via les déclarations des opérateurs
+Fig. 16 : parts de marché sur le chiffre d’affaires par opérateur
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+Point 2.1 ARPU GLOBAL 
+4,86%
+33,53%
+26,81%
+34,80%
+4,32%
+35,85%
+27,53%
+32,30%
+-0,54%
+2,32%
+0,71%
+-2,50%
+-3,00%
+-2,00%
+-1,00%
+0,00%
+1,00%
+2,00%
+3,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+Part de marché Chiffre d'affaire global 2022
+Part de marché Chiffre d'affaire global 2023
+Part de marché Chiffre d'affaire global Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 27 ---
+27
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+2.1. ARPU Global
+L’analyse de la situation économique indique effectivement une période difficile pour les 
+opérateurs en RDC. La baisse de l’ARPU (Average Revenue Per User) Global de 3,53 USD à 3,02 
+USD, soit une diminution de -13,7%, reflète les défis auxquels les opérateurs sont confrontés, 
+notamment en raison de la fluctuation des taux de change.
+La dépréciation du franc congolais (CDF) par rapport au dollar américain (USD) a été significative. 
+Sur toute l’année le cours moyen du CDF a connu une chute mémorable passant de 2.027,7 CDF 
+pour 1 USD à 2.658,7 CDF soit une baisse de valeur de 23,7% sur l’année et spécialement sur 
+le dernier trimestre 2023. Selon les chiffres de la Banque Centrale du Congo, le cours moyen 
+du CDF est passé de 2.271,2 CDF à 2.658,7 CDF pour 1 USD durant la période du 11 septembre 
+au 12 décembre 2023, ce qui représente une perte de valeur de 14,57% juste sur trois mois en 
+période de haute saisonnalité de consommation. Cette perte de valeur du CDF a rendu les coûts 
+opérationnels plus élevés pour les opérateurs de réseaux de télécommunications qui fixent leurs 
+prix en USD, car elles reçoivent moins de CDF pour chaque dollar lorsqu’ils convertissent leurs 
+revenus. 
+Cette situation a entraîné une pression accrue sur les marges bénéficiaires et à nécessité des 
+ajustements dans la stratégie de tarification ou dans la structure des coûts pour maintenir la 
+viabilité financière des opérateurs. Certains opérateurs ont envisagé des stratégies pour atténuer 
+l’impact des fluctuations monétaires, telles que la diversification des sources de revenus ou 
+l’ajustement des offres de services pour mieux s’adapter à la capacité de paiement des 
+consommateurs locaux. Ainsi, il devient important de suivre de près les tendances économiques 
+pour anticiper et réagir aux changements futurs du marché.
+Cependant, il est généralement reconnu que l’ARPU global dans les pays d’Afrique centrale 
+peut varier considérablement en raison de divers facteurs tels que la stabilité économique, 
+la régulation du marché des télécommunications, la concurrence entre les opérateurs, et les 
+niveaux de revenu des consommateurs. Les pays avec des économies plus diversifiées et des 
+marchés de télécommunications bien établis peuvent avoir un ARPU global plus élevé comparé 
+à ceux avec des marchés moins développés ou instables.
+
+--- PAGE 28 ---
+28
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 17 : évolution des ARPU Globaux 2022 & 2023
+Commentaire  
+   Fig. 17  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3,53
+3,02
+2,7 2,8 2,9 3 3,1 3,2 3,3 3,4 3,5 3,6
+2022
+2023
+AARRPPUU  GGlloobbaall
+ 2.2. Chiffre d’affaires Internet Mobile
+• Le Paysage Concurrentiel : Orange domine, Airtel et Vodacom en Course
+Dans l’arène compétitive en Internet Mobile des télécommunications en République 
+Démocratique du Congo, Orange continue de régner en maître. Avec une part de marché (PDM) 
+qui a légèrement augmenté, passant de 37,5 % en 2022 à 37,9 % en 2023, et une croissance 
+remarquable de 31,82 % de son chiffre d’affaires, Orange maintient sa position de leader.
+Airtel, le challenger persistant, a vu son chiffre d’affaires croître de 27,17 %. Cependant, sa PDM 
+a subi une légère baisse, passant de 31,7 % à 31,0 %. Cette situation pourrait être attribuée à la 
+fluctuation du Franc congolais face au Dollar, ainsi qu’à une stratégie agressive de tarification du 
+mégabit, réduit à 1 USD. La stratégie proactive d’Airtel, anticipant les besoins en diversifiant ses 
+capacités internet et en offrant des connexions rapides et économiques, a porté ses fruits malgré 
+une concurrence féroce et les défis techniques rencontrés par Vodacom.
+Vodacom, en troisième position, a également affiché une performance solide. Son chiffre d’affaires 
+a bondi de 156,8 millions USD à 213,1 millions USD, avec une croissance impressionnante de 
+35,87 % et une augmentation de sa PDM de 26,4 % à 27,5 %. Malgré des obstacles techniques, 
+Vodacom a démontré une résilience notable.
+Africell, quant à lui, détient la plus petite part de marché et la croissance la plus modeste. Avec 
+seulement 6,28 % d’augmentation de son chiffre d’affaires, sa PDM a diminué de 4,4 % à 3,6 
+%.
+Dans l’ensemble, le secteur a connu une croissance robuste de 30,30 % en termes de chiffre 
+d’affaires, témoignant de l’adoption croissante de l’internet mobile et de l’expansion du 
+marché. Ces données mettent en lumière la nécessité pour les entreprises de télécommunications 
+d’adopter des stratégies flexibles et réactives pour s’adapter aux évolutions du marché et répondre 
+
+--- PAGE 29 ---
+29
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+aux besoins des consommateurs. La capacité à anticiper les tendances et à offrir des services de 
+qualité à des prix compétitifs est essentielle. Orange illustre parfaitement cette approche, en se 
+positionnant comme un fournisseur de choix, notamment pour les entreprises et les clients VIP.
+Tableau 9 : évolution du Chiffre d’affaires entre 2022 et 2023
+Chiffre d’affaires internet mobile
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Orange 222 880 601 37,5% 293 803 735 37,9% 31,82%
+2 Airtel 188 626 684 31,7% 239 884 115 31,0% 27,17%
+3 Vodacom 156 877 845 26,4% 213 142 135 27,5% 35,87%
+4 Africell 25 868 615 4,4% 27 492 398 3,6% 6,28%
+Total 594 253 745 100,0% 774 322 384 100,0% 30,30%
+Fig. 18 : évolution du chiffre d’affaires par opérateur entre 2022 et 2023
+28 
+ 
+Tableau 9 : évolution du Chiffre d’affaires entre 2022 et 2023 
+ 
+Chiffre d'affaires internet mobile 
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023 
+1 Orange 222 880 601 37,5% 293 803 735 37,9% 31,82% 
+2 Airtel 188 626 684 31,7% 239 884 115 31,0% 27,17% 
+3 Vodacom 156 877 845 26,4% 213 142 135 27,5% 35,87% 
+4 Africell 25 868 615 4,4% 27 492 398 3,6% 6,28% 
+ Total  594 253 745 100,0% 774 322 384 100,0% 30,30% 
+       
+ 
+Fig. 18 : évolution du chiffre d’affaires par opérateur entre 2022 et 2023 
+ 
+ 
+Tableau 10 : évolution trimestrielle du Chiffre d’affaires Internet Mobile par opérateur entre 2022 et 
+2023 
+Chiffre d’affaires internet mobile par trimestre  
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell               5 989 985                6 788 780                7 129 098                7 584 535  
+Airtel             62 456 939             72 006 291             76 453 469             82 887 036  
+Orange             53 990 672             60 721 432             61 632 914             63 539 097  
+Vodacom             45 351 316             53 060 282             53 158 235             61 572 302  
+Total          167 788 912          192 576 785          198 373 716          215 582 971  
+25,87
+222,88
+188,63
+156,88
+27,49
+293,80
+239,88
+213,14
+6,28%
+31,82% 27,17% 35,87%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+ -
+  50
+  100
+  150
+  200
+  250
+  300
+  350
+1234
+Variation
+Chiffre d'affaires en USD
+Millions
+CChhiiffffrree  dd''aaffffaaiirreess  IInntteerrnneett  MMoobbiillee
+Chiffre d'affaire internet mobile 2022
+ Chiffre d'affaire internet mobile 2023
+Chiffre d'affaire internet mobile Variation 2022-2023
+Africell Airtel Orange Vodacom
+
+--- PAGE 30 ---
+30
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau 10 : évolution trimestrielle du Chiffre d’affaires Internet Mobile par opérateur entre 
+2022 et 2023
+Chiffre d’affaires internet mobile par trimestre 
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell               5 989 985               6 788 780               7 129 098                 7 584 535 
+Airtel            62 456 939            72 006 291            76 453 469            82 887 036 
+Orange            53 990 672            60 721 432            61 632 914            63 539 097 
+Vodacom            45 351 316            53 060 282            53 158 235            61 572 302 
+Total         167 788 912         192 576 785         198 373 716         215 582 971 
+Fig. 19 : tendance trimestrielle du chiffre d’affaires Internet mobile cumulatif par opérateur
+29 
+ 
+ 
+Fig. 19 : tendance trimestrielle du chiffre d’affaires Internet mobile cumulatif par opérateur 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+Fig. 20 : parts de marché du chiffre d’affaires Internet Mobile par opérateur 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+5,99 6,79 7,13 7,58
+62,46
+72,01
+76,45
+82,89
+53,99
+60,72 61,63
+63,54
+45,35
+53,06 53,16
+61,57
+ -
+  10
+  20
+  30
+  40
+  50
+  60
+  70
+  80
+  90
+T1-23 T2-23 T3-23 T4-23
+Chiffre d'affaires en USD
+Millions
+Africell Airtel Orange Vodacom
+4,35%
+37,51%
+31,74%
+26,40%
+3,55%
+37,94%
+30,98%
+27,53%
+-0,80%
+0,44%
+-0,76%
+1,13%
+-1,00%
+-0,50%
+0,00%
+0,50%
+1,00%
+1,50%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+1234
+Variation
+Parts de marché
+PPaarrttss  ddee  mmaarrcchhéé  cchhiiffffrree  dd''aaffffaaiirree  iinntteerrnneett  mmoobbiillee  
+Part de marché par opérateur  internet mobile 2022
+Part de marché par opérateur  internet mobile 2023
+Part de marché par opérateur  internet mobile Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 31 ---
+31
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 20 : parts de marché du chiffre d’affaires Internet Mobile par opérateur
+29 
+ 
+ 
+Fig. 19 : tendance trimestrielle du chiffre d’affaires Internet mobile cumulatif par opérateur 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+Fig. 20 : parts de marché du chiffre d’affaires Internet Mobile par opérateur 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+ 
+5,99 6,79 7,13 7,58
+62,46
+72,01
+76,45
+82,89
+53,99
+60,72 61,63
+63,54
+45,35
+53,06 53,16
+61,57
+ -
+  10
+  20
+  30
+  40
+  50
+  60
+  70
+  80
+  90
+T1-23 T2-23 T3-23 T4-23
+Chiffre d'affaires en USD
+Millions
+Africell Airtel Orange Vodacom
+4,35%
+37,51%
+31,74%
+26,40%
+3,55%
+37,94%
+30,98%
+27,53%
+-0,80%
+0,44%
+-0,76%
+1,13%
+-1,00%
+-0,50%
+0,00%
+0,50%
+1,00%
+1,50%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+1234
+Variation
+Parts de marché
+PPaarrttss  ddee  mmaarrcchhéé  cchhiiffffrree  dd''aaffffaaiirree  iinntteerrnneett  mmoobbiillee  
+Part de marché par opérateur  internet mobile 2022
+Part de marché par opérateur  internet mobile 2023
+Part de marché par opérateur  internet mobile Variation 2022-2023
+Africell Airtel Orange Vodacom
+Source : ARPTC, via les déclarations des opérateurs
+2.3. ARPU Internet Mobile
+• Analyse de l’ARPU pour l’Internet Mobile : Une Croissance Significative
+Dans le monde dynamique des télécommunications, l’ARPU (Average Revenue Per User) pour 
+l’internet mobile est un indicateur clé pour les opérateurs. Récemment, nous avons observé une 
+augmentation positive de cet indicateur, passant de 2,05 USD à 2,31 USD, soit une croissance 
+significative de 12,68 %. Cette évolution suggère que les utilisateurs dépensent davantage pour 
+les services de données mobiles.
+Comparativement à l’ARPU de la voix, cette croissance est encore plus marquée. En effet, l’ARPU 
+de la voix n’a pas suivi une trajectoire similaire. Cette divergence indique un changement dans 
+les habitudes de consommation : les utilisateurs privilégient désormais les services de données 
+mobiles.
+Pour les opérateurs, cette augmentation de l’ARPU est un signe positif. Elle contribue à leur 
+rentabilité et renforce leur capacité à investir dans de nouvelles technologies et infrastructures. 
+Le déploiement des fibres optiques (FTTH) en est un exemple concret.
+En somme, cette tendance favorable dans l’utilisation de l’internet mobile ouvre des opportunités 
+pour les opérateurs, tout en soulignant l’importance d’adapter leurs offres aux besoins changeants 
+des consommateurs. La course à l’innovation et à l’amélioration de l’expérience utilisateur reste 
+au cœur de leur stratégie pour rester compétitifs sur un marché orienté vers la mobilité.
+
+--- PAGE 32 ---
+32
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 21 : évolution des ARPU Internet Mobile 2022 & 2023
+30 
+ 
+2.3. ARPU Internet Mobile 
+ 
+ Analyse de l’ARPU pour l’Internet Mobile : Une Croissance Significative 
+ 
+Dans le monde dynamique des télécommunications, l’ARPU (Average Revenue Per User) pour 
+l’internet mobile est un indicateur clé pour les opérateurs. Récemment, nous avons observé une 
+augmentation positive de cet indicateur, passant de 2,05 USD à 2,31 USD, soit une croissance 
+significative de 12,68 %. Cette évolution suggère que les utilisateurs dépensent davantage pour 
+les services de données mobiles. 
+ 
+Comparativement à l’ARPU de la voix, cette croissance est encore plus marquée. En effet, l’ARPU 
+de la voix n’a pas suivi une trajectoire similaire. Cette divergence indique un changement dans les 
+habitudes de consommation : les utilisateurs privilégient désormais les services de données 
+mobiles. 
+ 
+Pour les opérateurs, cette augmentation de l’ARPU est un signe positif. Elle contribue à leur 
+rentabilité et renforce leur capacité à investir dans de nouvelles technologies et infrastructures. Le 
+déploiement des fibres optiques (FTTH) en est un exemple concret. 
+ 
+En somme, cette tendance favorable dans l’utilisation de l’internet mobile ouvre des opportunités 
+pour les opérateurs, tout en soulignant l’importance d’adapter leurs offres aux besoins changeants 
+des consommateurs. La course à l’innovation et à l’amélioration de l’expérience utilisateur reste 
+au cœur de leur stratégie pour rester compétitifs sur un marché orienté vers la mobilité. 
+ 
+    Fig. 21 : évolution des ARPU Internet Mobile 2022 & 2023 
+ 
+Source : ARPTC, via les déclarations des opérateurs 
+ 
+2,05
+2,31
+1,9 1,95 2 2,05 2,1 2,15 2,2 2,25 2,3 2,35
+2022
+2023
+AARRPPUU  IInntteerrnneett  MMoobbiillee  
+ARPU
+Source : ARPTC, via les déclarations des opérateurs
+2.4. Chiffre d’affaires des opérateurs de réseaux mobiles (ORMs) sur commis-
+sions payées par les SFM
+“Analyse des Revenus des Opérateurs GSM et de leurs Filiales Fintech : Un Enjeu Critique pour 
+le Marché Mobile”
+Dans le monde complexe des télécommunications, les opérateurs de réseau mobile ont établi 
+des partenariats avec leurs filiales fintech pour exploiter leurs infrastructures. Ces filiales, 
+spécialisées dans les services financiers mobiles tels que les paiements, les transferts d’argent et 
+les prêts, bénéficient ainsi de l’expertise et de la portée des opérateurs GSM.
+Mais comment ces opérateurs génèrent-ils des revenus à partir de ces collaborations ? La réponse 
+réside dans les mécanismes de paiement. Les opérateurs GSM facturent leurs filiales fintech 
+soit par commission, soit de manière forfaitaire, en fonction des accords conclus. Ces revenus 
+sont ensuite comptabilisés pour respecter le périmètre financier correspondant à l’utilisation de 
+l’infrastructure télécom.
+Cependant, les dynamiques internes varient d’un opérateur à l’autre. Certains, comme Orange, 
+tirent proportionnellement plus de revenus de leurs filiales de monnaie mobile que leurs 
+concurrents. Ces différences dépendent des accords internes et de la valorisation des services 
+fournis par l’opérateur GSM à sa filiale de monnaie mobile.
+Les chiffres des revenus laissent songeur. Malgré des croissances fulgurantes, nous constatons 
+que le leader du marché double de taille tandis que ses revenus restent relativement constants. 
+Cette situation soulève des questions sur la viabilité à long terme de ce modèle économique.
+Face à ces enjeux, le régulateur financier, en l’occurrence la Banque Centrale du Congo (BCC), doit 
+jouer un rôle crucial. Il est impératif que les données déclarées par les opérateurs correspondent 
+
+--- PAGE 33 ---
+33
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+au trafic financier réel enregistré tout au long de l’année. Une corégulation intelligente, alliant 
+confiance et contrôle, est nécessaire pour garantir la transparence et la stabilité du marché.
+En somme, le secteur des services financiers mobiles, représentant plus de 300 millions de 
+dollars, est en passe de devenir un élément critique des revenus des opérateurs. La RDC doit 
+naviguer avec prudence dans ce marché en constante évolution, où la technologie mobile joue 
+un rôle central.
+Tableau 11 : chiffres d’affaires des ORMs sur commissions payées par les SFM TTC en USD  
+(Comptabilisés dans le CA global à partir du T1-23)
+Chiffre d’affaires des ORMs sur commissions payées par les SFM
+Opérateurs 2022 2023 Variation 2022-2023
+Africell  N/A  145 309  N/A 
+Airtel  N/A 525 864  N/A 
+Orange  N/A 5 336 126  N/A 
+Vodacom  N/A 3 857 061  N/A 
+Total  N/A  9 864 360  N/A 
+Tableau 12 : évolution trimestrielle du Chiffre d’affaires des ORMs sur SFM entre 2022 et 
+2023
+Chiffre d’affaire des ORMs sur commissions payées par les SFM (trimestriel)
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell            78 771            19 577            21 796            25 165 
+Airtel          101 595          120 268          140 138          163 863 
+Orange       1 316 010       1 360 101       1 329 497       1 330 518 
+Vodacom          671 040       1 019 283       1 041 096       1 125 642 
+Total       2 167 416       2 519 229       2 532 527       2 645 188 
+
+--- PAGE 34 ---
+34
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 22 : tendance trimestrielle du chiffre d’affaires des ORMs sur SFM par opérateur
+32 
+ 
+ 
+Tableau 11 : chiffres d'affaires des ORMs sur commissions payées par les SFM TTC en USD  
+                      (Comptabilisés dans le CA global à partir du T1-23) 
+ 
+Chiffre d’affaires des ORMs sur commissions payées par les SFM 
+Opérateurs 2022 2023 Variation 2022-2023 
+Africell  N/A                         145 309   N/A  
+Airtel   N/A                         525 864   N/A  
+Orange   N/A                     5 336 126   N/A  
+Vodacom   N/A                     3 857 061   N/A  
+Total   N/A                     9 864 360   N/A  
+ 
+Tableau 12 : évolution trimestrielle du Chiffre d’affaires des ORMs sur SFM entre 2022 et 2023 
+Chiffre d'affaire des ORMs sur commissions payées par les SFM (trimestriel) 
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell            78 771             19 577             21 796             25 165  
+Airtel           101 595           120 268           140 138           163 863  
+Orange        1 316 010        1 360 101        1 329 497        1 330 518  
+Vodacom           671 040        1 019 283        1 041 096        1 125 642  
+Total        2 167 416        2 519 229        2 532 527        2 645 188  
+ 
+ 
+Fig. 22 : tendance trimestrielle du chiffre d’affaires des ORMs sur SFM par opérateur 
+ 
+  
+Source : ARPTC, via les déclarations des opérateurs 
+0,079 0,020 0,022 0,025 0,102 0,120 0,140 0,164
+1,316 1,360 1,329 1,331
+0,671
+1,019 1,041
+1,126
+ -
+ 0
+ 0
+ 1
+ 1
+ 1
+ 1
+ 1
+ 2
+T1-23 T2-23 T3-23 T4-23
+Chiffres d'affaires en USD
+Millions
+Africell Airtel Orange Vodacom
+Source : ARPTC, via les déclarations des opérateurs
+Tableau 13 : part de marché du chiffre d’affaires ORMs sur SFM par opérateur
+Part de marché par opérateur sur commissions payées par SFM
+Opérateurs 2022 2023 Variation 2022-2023
+Africell N/A 1,47% N/A
+Airtel N/A 5,33% N/A
+Orange N/A 54,10% N/A
+Vodacom N/A 39,10% N/A
+Total part de Marché N/A 100,00% N/A
+2.5. ARPU (Commission ORM)
+Tableau 14 : ARPU (des ORMs sur commissions payées par les SFM)
+ARPU (Commission ORM)
+ARPU
+2022 2023
+N/A 0,04
+
+--- PAGE 35 ---
+35
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+2.6. Chiffre d’affaires des SFM
+Tableau 15 : chiffres d’affaires des SFM sur les transactions en USD (non comptabilisés dans 
+le chiffre d’affaires des ORMs à partir du T1-23)
+Chiffre d’affaires SFM
+Opérateurs 2022 2023 Variation 2022-2023
+Africell             454 132             633 583 39,52%
+Airtel        83 733 965      106 842 895 27,60%
+Orange        43 111 655        49 019 870 13,70%
+Vodacom      112 529 633      148 126 047 31,63%
+Total      239 829 385      304 622 395 27,02%
+Fig. 23 : tendance du chiffre d’affaires des SFM par opérateur au cours de l’année 2023Fig. 23 : tendance du chiffre d’affaires des SFM par opérateur au cours de l’année 2023 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+0,45
+83,73
+43,11
+112,53
+0,63
+106,84
+49,02
+148,13
+39,52%
+27,60%
+13,70%
+31,63%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+45,00%
+ -
+ 20
+ 40
+ 60
+ 80
+ 100
+ 120
+ 140
+ 160
+Africell Airtel Orange Vodacom
+Variation 
+Chiffres d'affaires en USD
+Millions
+CChhiiffffrree  dd''aaffffaaiirree  SSFFMM
+Chiffre d'affaire SFM 2022 Chiffre d'affaire SFM 2023 Chiffre d'affaire SFM Variation 2022-2023
+Source : ARPTC, via les déclarations des opérateurs
+
+--- PAGE 36 ---
+36
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau 16 : chiffres d’affaires des SFM sur les transactions en USD (non comptabilisés dans 
+le chiffre d’affaires à partir du T1-23) par trimestre
+Chiffre d’affaires SFM par trimestre 
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell            78 771          132 700          178 065          244 047 
+Airtel     22 782 407     25 245 125     28 112 306     30 703 056 
+Orange     11 766 088     11 815 389     12 500 239     12 938 154 
+Vodacom     35 158 653     33 397 422     37 495 617     42 074 355 
+Total     69 785 919     70 590 636     78 286 228     85 959 612 
+Fig. 24 : tendance trimestrielle du chiffre d’affaires cumulé des SFM par opérateur
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,08 0,13 0,18 0,24
+22,78 25,25 28,11 30,70
+11,77 11,82 12,50 12,94
+35,16 33,40
+37,50
+42,07
+ -
+ 10
+ 20
+ 30
+ 40
+ 50
+ 60
+ 70
+ 80
+ 90
+ 100
+T1-23 T2-23 T3-23 T4-23
+Chiffres d'affaires Millions
+CChhiiffffrree  dd''aaffffaaiirree  SSFFMM  ppaarr  ttrriimmeessttrree  
+Africell Airtel Orange Vodacom
+
+--- PAGE 37 ---
+37
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 25 : part de marché du chiffre d’affaires des SFM Fig. 25 : part de marché du chiffre d’affaires des SFM  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+0,2%
+34,9%
+18,0%
+46,9%
+0,2%
+35,1%
+16,1%
+48,6%
+0,02%
+0,16%
+-1,88%
+1,71%
+-2,50%
+-2,00%
+-1,50%
+-1,00%
+-0,50%
+0,00%
+0,50%
+1,00%
+1,50%
+2,00%
+0,00%
+10,00%
+20,00%
+30,00%
+40,00%
+50,00%
+60,00%
+Africell Airtel Orange Vodacom
+Variation
+Parts de marché
+PPaarrtt  ddee  mmaarrcchhéé  CChhiiffffrree  dd''aaffffaaiirree  SSFFMM  
+Part de marché par opérateur  sur les chiffres d'affaire des SFM 2022
+Part de marché par opérateur  sur les chiffres d'affaire des SFM 2023
+Part de marché par opérateur  sur les chiffres d'affaire des SFM Variation 2022-2023
+2.7. ARPU (transaction SFM)
+Fig. 26 : évolution de l’ARPU des SFM entre 2022 et 2023
+2.7. ARPU (transaction SFM) 
+Fig. 26 : évolution de l’ARPU des SFM entre 2022 et 2023 
+ 
+ 
+ 
+Evolution du chiffre d'affaires du marché, Voix vs Data (2023-2027) 
+ 
+  
+2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 % Var CAGR% 
+CA voix $1 285 194 472 $1 450 140 580 $1 138 016 691 -21,5% $1 144 631 840 0,6% $1 093 256 593 -4,5% $874 499 249 -20,0% $763 412 471 -12,7% -10,14% 
+ % Voix 74% 71% 59%   52%   43%   30%   23%     
+CA Internet 
+Mobile/data 
+$443 696 824 $594 253 745 $774 322 384 30,3% $1 053 078 442 36,0% $1 432 186 681 38,0% $1 976 417 620 30,0% $2 569 342 907 27,0% 27,64% 
+Mobile/data % 26% 29% 40%   48%   56%   69%   76%     
+1,7
+1,41
+0 0,2 0,4 0,6 0,8 1 1,2 1,4 1,6 1,8
+2022
+2023
+ARPU en USD
+AARRPPUU  ((ttrraannssaaccttiioonn  SSFFMM))
+
+--- PAGE 38 ---
+38
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+
+--- PAGE 39 ---
+39
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+CHAPITRE III :  
+TRAFIC (VOIX & DATA)
+
+--- PAGE 40 ---
+40
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+III. Volume trafic voix
+Le secteur des télécommunications en République Démocratique du Congo (RDC) a traversé 
+une année de transformation, marquée par une baisse globale du trafic voix. Les chiffres parlent 
+d’eux-mêmes : une baisse de 16,6 milliards de minutes en 2022 à 15,2 milliards de minutes 
+en 2023, soit une diminution notable de 8,52 %. Cette tendance révèle un changement dans 
+les habitudes de communication des utilisateurs, qui se détournent progressivement de la voix 
+au profit d’autres formes de communication.
+Vodacom, le géant du secteur, a conservé le plus grand volume de trafic voix en 2022 avec 
+6.047.952. 134 minutes et une part de marché (PDM) de 36,3 %. Malgré une légère baisse, 
+Vodacom continue de dominer le marché en 2023.
+Orange, quant à lui, a vu son volume de trafic voix passer de 4.981.530.689 minutes en 2022 à 
+4.353.126.820 minutes en 2023, entraînant une baisse de la PDM de 29,9 % à 28,6 %, soit une 
+variation de -12,61 %. Une érosion qui témoigne de la volatilité du marché.
+Airtel a également connu une baisse de volume, passant de 4.671.927.948 minutes à 4.525.803.256 
+minutes, mais a vu sa PDM croître de 28,1 % à 29,7 %, une variation de -3,13 %. Cette 
+performance suggère une stratégie de résilience face à la concurrence.
+Africell, avec un volume de trafic voix de 944.966.769 minutes en 2022 et une PDM de 5,7 %, a 
+subi la plus grande baisse en 2023, tombant à 581.021.686 minutes et une PDM de 3,8 %, soit 
+une variation de -38,51 %. Un recul qui pourrait questionner sa stratégie sur le marché.
+Ces données illustrent l’importance pour les opérateurs de s’adapter rapidement aux nouvelles 
+réalités du marché et aux préférences des consommateurs. Avec la montée en puissance des 
+services de données et de messagerie, la voix n’est plus le seul vecteur de communication 
+privilégié. Les opérateurs doivent donc innover pour rester pertinents dans un écosystème en 
+constante évolution
+Tableau 17 : volumes globaux de trafics voix en minutes
+Volume trafic voix (en minute)
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 6 047 952 134 36,3% 5 768 138 527 37,9% -4,63%
+2 Airtel 4 671 927 948 28,1% 4 525 803 256 29,7% -3,13%
+3 Orange 4 981 530 689 29,9% 4 353 126 820 28,6% -12,61%
+4 Africell 944 966 769 5,7% 581 021 686 3,8% -38,51%
+Total 16 646 377 540 100,0% 15 228 090 291 100,0% -8,52%
+
+--- PAGE 41 ---
+41
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 27: tendance du volume global du trafics voix en minutes par opérateur (2022 & 2023)
+39 
+ 
+Fig. 27: tendance du volume global du trafics voix en minutes par opérateur (2022 & 2023) 
+ 
+ 
+ 
+Tableau 18 : volume trafic voix en minute par trimestre par opérateur 
+Volume trafic voix par trimestre (en minute)  
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell             162 978 384              153 357 468              125 787 729              138 898 105  
+Airtel          1 158 072 802          1 160 080 616          1 114 576 139          1 093 073 699  
+Orange          1 031 065 955          1 046 485 571          1 172 626 105          1 102 949 189  
+Vodacom          1 503 047 676          1 369 036 033          1 445 571 478          1 450 483 340  
+Total          3 855 164 817          3 728 959 688          3 858 561 452          3 785 404 334  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+945 
+4 672 4 982 
+6 048 
+581 
+4 526 4 353 
+5 768 
+-38,51%
+-3,13% -12,61% -4,63%
+-45,00%
+-40,00%
+-35,00%
+-30,00%
+-25,00%
+-20,00%
+-15,00%
+-10,00%
+-5,00%
+0,00%
+ -
+ 1 000
+ 2 000
+ 3 000
+ 4 000
+ 5 000
+ 6 000
+ 7 000
+Africell Airtel Orange Vodacom
+Variation
+Trafic voix en minutes
+Millions
+Volume trafic voix (en minute) 2022
+ Volume trafic voix (en minute) 2023
+Volume trafic voix (en minute) Variation 2022-2023
+Tableau 18 : volume trafic voix en minute par trimestre par opérateur
+Volume trafic voix par trimestre (en minute) 
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell             162 978 384             153 357 468             125 787 729             138 898 105 
+Airtel         1 158 072 802         1 160 080 616         1 114 576 139         1 093 073 699 
+Orange         1 031 065 955         1 046 485 571         1 172 626 105           1 102 949 189 
+Vodacom         1 503 047 676         1 369 036 033         1 445 571 478         1 450 483 340 
+Total         3 855 164 817         3 728 959 688         3 858 561 452         3 785 404 334 
+ 
+
+--- PAGE 42 ---
+42
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 28 : tendance du volume global cumulé du trafic voix en minutes par trimestre par 
+opérateur : 2023)
+40 
+ 
+Fig. 28 : tendance du volume global cumulé du trafic voix en minutes par trimestre par opérateur : 2023) 
+ 
+ 
+ 
+Fig.  29 : part de marché du volume global du trafic voix en minutes par opérateur (2022 & 2023) 
+ 
+ 
+ 
+ 
+ 
+ 
+163 153 126 139 
+1 158 1 160 1 115 1 093 
+1 031 1 046 
+1 173 
+1 103 
+1 503 
+1 369 
+1 446 1 450 
+ -
+  200
+  400
+  600
+  800
+ 1 000
+ 1 200
+ 1 400
+ 1 600
+T1-23 T2-23 T3-23 T4-23
+Trafic voix en minutes
+Millions
+Africell Airtel Orange Vodacom
+5,68%
+28,07%
+29,93%
+36,33%
+3,82%
+29,72%
+28,59%
+37,88%
+-32,79%
+5,89%
+-4,48%
+4,26%
+-35,00%
+-30,00%
+-25,00%
+-20,00%
+-15,00%
+-10,00%
+-5,00%
+0,00%
+5,00%
+10,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+Part de matché Trafic Voix 2022 Part de matché Trafic Voix 2023 Part de matché Trafic Voix Variation 2022-2023
+Fig.  29 : part de marché du volume global du trafic voix en minutes par opérateur (2022 & 
+2023)
+40 
+ 
+Fig. 28 : tendance du volume global cumulé du trafic voix en minutes par trimestre par opérateur : 2023) 
+ 
+ 
+ 
+Fig.  29 : part de marché du volume global du trafic voix en minutes par opérateur (2022 & 2023) 
+ 
+ 
+ 
+ 
+ 
+ 
+163 153 126 139 
+1 158 1 160 1 115 1 093 
+1 031 1 046 
+1 173 
+1 103 
+1 503 
+1 369 
+1 446 1 450 
+ -
+  200
+  400
+  600
+  800
+ 1 000
+ 1 200
+ 1 400
+ 1 600
+T1-23 T2-23 T3-23 T4-23
+Trafic voix en minutes
+Millions
+Africell Airtel Orange Vodacom
+5,68%
+28,07%
+29,93%
+36,33%
+3,82%
+29,72%
+28,59%
+37,88%
+-32,79%
+5,89%
+-4,48%
+4,26%
+-35,00%
+-30,00%
+-25,00%
+-20,00%
+-15,00%
+-10,00%
+-5,00%
+0,00%
+5,00%
+10,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+Part de matché Trafic Voix 2022
+ Part de matché Trafic Voix 2023 Part de matché Trafic Voix Variation 2022-2023
+
+--- PAGE 43 ---
+43
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+3.1. MoU (Minutes of Use : volume moyen de minutes par utilisateur par mois)
+• L’Impact des Plateformes de Messagerie sur la Durée des Appels Vocaux
+La réduction du MoU (Minutes of Use) moyen, passant de 28 minutes à 23 minutes, est un 
+phénomène significatif dans le secteur des télécommunications. Cette tendance est largement 
+attribuée à l’adoption croissante des plateformes de messagerie instantanée telles que WhatsApp, 
+Messenger et autres. Ces applications, qui offrent une communication rapide et souvent sans 
+frais supplémentaires, ont profondément modifié les habitudes de communication des citadins.
+Les plateformes de messagerie instantanée ont non seulement amélioré la vitesse et le contenu 
+de la communication, mais elles ont également renforcé la présence sociale, permettant aux 
+utilisateurs de rester connectés de manière plus informelle et instantanée. En conséquence, les 
+appels vocaux traditionnels, qui étaient autrefois la norme pour les communications personnelles 
+et professionnelles, sont désormais en déclin.
+Cette transition vers la messagerie instantanée est devenue une habitude ancrée, surtout chez 
+les citadins qui, par réflexe, optent pour ces applications pour leurs interactions quotidiennes. 
+L’efficacité, la commodité et la capacité de ces plateformes à faciliter des communications rapides 
+et collaboratives sont quelques-unes des raisons pour lesquelles les utilisateurs les préfèrent aux 
+appels vocaux traditionnels 
+Fig. 30 : tendance du MoU (temps moyen d’utilisation du téléphone par abonnement par 
+mois) en minutes
+41 
+ 
+3.1. MoU (Minutes of Use : volume moyen de minutes par utilisateur par mois) 
+ 
+ L’Impact des Plateformes de Messagerie sur la Durée des Appels Vocaux 
+La réduction du MoU (Minutes of Use) moyen, passant de 28 minutes à 23 minutes, est un 
+phénomène significatif dans le secteur des télécommunications. Cette tendance est largement 
+attribuée à l’adoption croissante des plateformes de messagerie instantanée telles que 
+WhatsApp, Messenger et autres. Ces applications, qui offrent une communication rapide et 
+souvent sans frais supplémentaires, ont profondément modifié les habitudes de communication 
+des citadins. 
+ 
+Les plateformes de messagerie instantanée ont non seulement amélioré la vitesse et le contenu 
+de la communication, mais elles ont également renforcé la présence sociale, permettant aux 
+utilisateurs de rester connectés de manière plus informelle et instantanée. En conséquence, les 
+appels vocaux traditionnels, qui étaient autrefois la norme pour les communications personnelles 
+et professionnelles, sont désormais en déclin. 
+ 
+Cette transition vers la messagerie instantanée est devenue une habitude ancrée, surtout chez les 
+citadins qui, par réflexe, optent pour ces applications pour leurs interactions quotidiennes. 
+L’efficacité, la commodité et la capacité de ces plateformes à faciliter des communications 
+rapides et collaboratives sont quelques-unes des raisons pour lesquelles les utilisateurs les 
+préfèrent aux appels vocaux traditionnels 
+ 
+Fig. 30 : tendance du MoU (temps moyen d'utilisation du téléphone par abonnement par mois) en minutes 
+ 
+ 
+ 
+28,67
+23,31
+0 5 10 15 20 25 30 35
+2022
+2023
+MoU en mégabytes
+MMooUU  
+
+--- PAGE 44 ---
+44
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+3.2. Volume trafic data
+• La Révolution Numérique en RDC : Une Croissance Explosive des Données Mobiles
+Le secteur des données mobiles en République Démocratique du Congo (RDC) connaît une 
+révolution, avec une augmentation globale du trafic de près de 45 %. Cette expansion fulgurante 
+est le reflet d’une adoption massive des services de données par les utilisateurs, stimulée par une 
+concurrence acharnée entre les opérateurs pour fournir des connexions toujours plus rapides et 
+fiables. Dans cette course effrénée à la connectivité, Airtel se distingue en tête de peloton, tandis 
+que Vodacom se profile comme un concurrent de taille.
+Airtel :
+En 2022, Airtel a affiché un volume de trafic de données de 166.738.856.960 mégabytes (MB), 
+s’arrogeant une part de marché (PDM) de 34,4 %.
+En 2023, le géant des télécoms a vu son volume exploser à 256.170.544.281 MB, avec une PDM 
+grimpant à 36,4 %, marquant une croissance vertigineuse de 53,64 %. Airtel consolide ainsi sa 
+suprématie dans l’arène des données mobiles.
+Orange :
+Orange, en 2022, a enregistré un volume de trafic de données de 165.886.766.865 MB pour une 
+PDM de 34,2 %.
+L’année suivante, bien que sa croissance ait été plus modeste, son volume a crû à 218.444.470.886 
+Mo, avec une PDM réduite à 31,1 %, soit une hausse de 31,68 %.
+Vodacom :
+Vodacom n’est pas en reste avec une croissance robuste. En 2022, son volume de trafic de 
+données s’élevait à 126.752.628.949 Mo et une PDM de 26,1 %.
+En 2023, ce volume a grimpé à 190.524.446.530 MB, avec une PDM légèrement accrue à 27,1 %, 
+traduisant une augmentation de 50,31 %.
+Africell :
+Africell, bien que détenant la plus petite part de marché, n’a pas été en marge de cette croissance. 
+Son volume de trafic de données est passé de 25.704.742.840 MB en 2022 à 38.183.982.692 Mo 
+en 2023, soit une progression notable de 48,55 %.
+Ces chiffres témoignent de l’importance stratégique des données mobiles dans le paysage des 
+télécommunications en RDC. Ils soulignent également l’impératif pour les opérateurs de rester 
+à la pointe de l’innovation pour répondre aux besoins sans cesse croissants des consommateurs 
+en matière de connectivité.
+
+--- PAGE 45 ---
+45
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau 19 : volumes globaux de trafics data par opérateur (en mégabytes)
+Volume trafic data (en mégabytes)
+Opérateurs 2022 2023 Variation 2022-2023
+Africell  25 704 742 840 38 183 982 692 48,55%
+Airtel  166 738 856 960  256 170 544 281 53,64%
+Orange  165 886 766 865  218 444 470 886 31,68%
+Vodacom  126 752 628 949 190 524 446 530 50,31%
+Total 485 082 995 614 703 323 444 387 44,99%
+Fig. 31 : évolution du volume global du trafic data par opérateur entre 2022 & 2023 (en 
+mégabytes)
+43 
+ 
+Tableau 19 : volumes globaux de trafics data par opérateur (en mégabytes) 
+ 
+Volume trafic data (en mégabytes) 
+Opérateurs 2022 2023 Variation 2022-2023 
+Africell                   25 704 742 840                    38 183 982 692  48,55% 
+Airtel                 166 738 856 960                 256 170 544 281  53,64% 
+Orange                 165 886 766 865                 218 444 470 886  31,68% 
+Vodacom                 126 752 628 949                 190 524 446 530  50,31% 
+Total                 485 082 995 614                 703 323 444 387  44,99% 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. 31 : évolution du volume global du trafic data par opérateur entre 2022 & 2023 (en mégabytes) 
+ 
+ 
+25,70
+166,74 165,89
+126,75
+38,18
+256,17
+218,44
+190,5248,55%
+53,64%
+31,68%
+50,31%
+0,00%
+10,00%
+20,00%
+30,00%
+40,00%
+50,00%
+60,00%
+ -
+  50
+  100
+  150
+  200
+  250
+  300
+Africell Airtel Orange Vodacom
+Variation
+Trafic data en mégabytes
+Milliards
+Volume trafic data (en mégabytes) 2022
+ Volume trafic data (en mégabytes) 2023
+Volume trafic data (en mégabytes) Variation 2022-2023
+
+--- PAGE 46 ---
+46
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau 20 : volumes globaux de trafic data en mégabytes par trimestre par opérateur
+Volume trafic data par trimestre (en mégabytes) 
+Opérateurs T1-23 T2-23 T3-23 T4-23
+Africell         7 994 905 774         9 309 205 194      10 210 940 753      10 668 930 971 
+Airtel      54 321 594 756      57 498 294 283      68 200 133 877      76 150 521 365 
+Orange      48 824 389 211      51 297 936 326      54 282 396 042      64 039 749 307 
+Vodacom      39 081 343 819      42 941 763 204      49 503 154 074      58 998 185 433 
+Total   150 222 233 560   161 047 199 007   182 196 624 744   209 857 387 076 
+Fig. 32 :  tendance trimestrielle du volume global cumulé du trafic data en mégabytes par 
+opérateur
+ 
+44 
+ 
+Tableau 20 : volumes globaux de trafic data en mégabytes par trimestre par opérateur 
+ 
+Volume trafic data par trimestre (en mégabytes)  
+Opérateurs T1-23 T2-23 T3-23 T4-23 
+Africell         7 994 905 774          9 309 205 194       10 210 940 753       10 668 930 971  
+Airtel       54 321 594 756       57 498 294 283       68 200 133 877       76 150 521 365  
+Orange       48 824 389 211       51 297 936 326       54 282 396 042       64 039 749 307  
+Vodacom       39 081 343 819       42 941 763 204       49 503 154 074       58 998 185 433  
+Total    150 222 233 560    161 047 199 007    182 196 624 744    209 857 387 076  
+ 
+ 
+Fig. 32 :  tendance trimestrielle du volume global cumulé du trafic data en mégabytes par opérateur  
+ 
+ 
+ 
+  
+7,99 9,31 10,21 10,67
+54,32
+57,50
+68,20
+76,15
+48,82 51,30
+54,28
+64,04
+39,08
+42,94
+49,50
+59,00
+ -
+  10
+  20
+  30
+  40
+  50
+  60
+  70
+  80
+T1-23 T2-23 T3-23 T4-23
+Milliards
+Africell Airtel Orange Vodacom
+
+--- PAGE 47 ---
+47
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Fig. 33 : part de marché du volume global du trafic data entre 2022 et 2023 
+45 
+ 
+ 
+Fig. 33 : part de marché du volume global du trafic data entre 2022 et 2023  
+ 
+ 
+ 
+ 
+ 
+3.3. MBoU 
+ 
+Fig. 34 : MBoU en (nombre de mégabyte moyen par utilisateur par mois) en mégabytes  
+ 
+ 
+5,30%
+34,37% 34,20%
+26,13%
+5,43%
+36,42%
+31,06%
+27,09%2,45%
+5,96%
+-9,18%
+3,67%
+-10,00%
+-8,00%
+-6,00%
+-4,00%
+-2,00%
+0,00%
+2,00%
+4,00%
+6,00%
+8,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+Variation
+Parts de marché
+Part de marché Trafic data  2022
+ Part de marché Trafic data  2023
+Part de marché Trafic data  Variation 2022-2023
+1 677
+2 096
+0 500 1 000 1 500 2 000 2 500
+2022
+2023
+MBoU en mégabytes
+MMBBooUU  
+3.3. MBoU
+Fig. 34 : MBoU en (nombre de mégabyte moyen par utilisateur par mois) en mégabytes 
+45 
+ 
+ 
+Fig. 33 : part de marché du volume global du trafic data entre 2022 et 2023  
+ 
+ 
+ 
+ 
+ 
+3.3. MBoU 
+ 
+Fig. 34 : MBoU en (nombre de mégabyte moyen par utilisateur par mois) en mégabytes  
+ 
+ 
+5,30%
+34,37% 34,20%
+26,13%
+5,43%
+36,42%
+31,06%
+27,09%2,45%
+5,96%
+-9,18%
+3,67%
+-10,00%
+-8,00%
+-6,00%
+-4,00%
+-2,00%
+0,00%
+2,00%
+4,00%
+6,00%
+8,00%
+0,00%
+5,00%
+10,00%
+15,00%
+20,00%
+25,00%
+30,00%
+35,00%
+40,00%
+Africell Airtel Orange Vodacom
+Variation
+Parts de marché
+Part de marché Trafic data  2022
+ Part de marché Trafic data  2023
+Part de marché Trafic data  Variation 2022-2023
+1 677
+2 096
+0 500 1 000 1 500 2 000 2 500
+2022
+2023
+MBoU en mégabytes
+MMBBooUU  
+
+--- PAGE 48 ---
+48
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+
+--- PAGE 49 ---
+49
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+CHAPITRE IV :  
+PRÉVISIONS MARCHÉ 2024 
+
+--- PAGE 50 ---
+50
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+IV.  Prévisions de l’évolution des marchés 2023-2027
+• La RDC : Une Révolution Numérique silencieuse 
+La République Démocratique du Congo (RDC) est au cœur d’une transformation numérique 
+qui, bien que discrète, s’avère capitale. Les statistiques récentes révèlent une expansion 
+remarquable dans le domaine des télécommunications, avec une prévision de croissance du 
+nombre d’abonnements mobiles de 56,2 millions en 2023 à 71,4 millions en 2027. 
+Cette progression traduit un taux de croissance annuel composé (CAGR) de 5,28%, témoignant 
+de l’évolution des infrastructures et de l’adoption croissante des technologies mobiles parmi 
+les Congolais. L’Autorité de Régulation des Postes et Télécommunications du Congo (ARPTC) 
+anticipe, sur cette base, une hausse de 6,7% pour l’année 2024, atteignant ainsi 59,7 millions 
+d’abonnés.
+En parallèle, la démographie de la RDC connaîtra une croissance régulière, passant de 92,9 
+millions d’habitants en 2021 à 107,9 millions en 2027 pour un taux de croissance moyen 
+annuel de 3% (Source BCC). Cette augmentation constante de la population souligne le rôle 
+crucial d’un secteur des télécommunications solide, essentiel pour satisfaire les besoins de 
+communication et de connectivité d’une population grandissante.
+Le taux de pénétration mobile, indicateur du pourcentage de la population possédant un 
+abonnement mobile, est également en hausse, passant de 53,1% en 2021 à 66,1% en 2027. 
+Cette évolution suggère que la RDC est en bonne voie pour rejoindre ses voisins africains en 
+matière de connectivité.
+Ces chiffres illustrent l’immense potentiel du marché des télécommunications en RDC et 
+l’impératif pour les opérateurs et décideurs de poursuivre les investissements dans l’innovation 
+et les infrastructures pour accompagner cette croissance. Avec une jeunesse de plus en plus 
+connectée et une économie en pleine transition numérique, la RDC se positionne comme un 
+acteur incontournable du paysage technologique africain de demain.
+
+--- PAGE 51 ---
+51
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Prévisions de la croissance des abonnements de 2023 -2027
+Libellés 2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 CAGR%
+Abonnements des opérateurs 49 341 814 52 460 942 56 268 376 7,3% 59 731 657 6,7% 63 706 759 6,0% 67 527 932 5,8% 71 431 259 5,28%
+Population de la RDC 92 992 487 95 210 421 95 207 000 3,2% 98 253 624 3,2% 101 397 740 3,2% 104 642 468 3,2% 107 991 027 2,12%
+Taux de pénétration mobile 53,1% 55,1% 59,1%  60,8%  62,8%  64,5%  66,1%  
+Page 3 | 9 
+ 
+ 
+                   
+Libellés 2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 CAGR% 
+Abonnements des opérateurs 49 341 814 52 460 942 56 268 376 7,3% 59 731 657 6,7% 63 706 759 6,0% 67 527 932 5,8% 71 431 259 5,28% 
+Population de la RDC 92 992 487 95 210 421 95 207 000 3,2% 98 253 624 3,2% 101 397 740 3,2% 104 642 468 3,2% 107 991 027 2,12% 
+Taux de pénétration mobile 53,1% 55,1% 59,1%   60,8%   62,8%   64,5%   66,1%   
+ 
+93 95 95 98 101 105 108
+49,34 52,46 56,27 59,73 63,71 67,53 71,43
+0
+20
+40
+60
+80
+100
+120
+2021 2022 2023 2024 2025 2026 2027
+Nombre d'abonnements
+Millions
+Prévions de la croissance des abonnements (2023-2027)
+CAGR 5,28%
+Population de la RDC Abonnements ds opérateurs Linéaire (Abonnements ds opérateurs)
+PREVISIONS DE LA CROISSANCE DES ABONNEMENTS DE 2023 -2027 
+
+--- PAGE 52 ---
+52
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+La dynamique anticipée de croissance du Chiffre d’Affaires du marché (2023-2027)
+• La RDC : De la voix à la donnée 
+Dans un paysage médiatique en constante évolution, le tableau des données financières du 
+secteur des télécommunications révèle une transition marquée de la voix vers les données. 
+Alors que le monde devient de plus en plus connecté, les chiffres ne mentent pas : l’ère de la 
+voix est en déclin, tandis que les données prennent le dessus. Le revenu de la voix, autrefois 
+pilier de l’industrie des télécommunications, va connaître une baisse significative de 10,14% de 
+CAGR, passant de $1.3 milliard USD en 2021 à 763,4 millions USD en 2027. Cette chute reflète 
+un changement dans les habitudes de consommation, où les appels vocaux cèdent la place aux 
+services de données et de messagerie instantanée. L’année 2025 verra la suprématie définitive 
+des revenus data sur la voix.
+Il va de soi que le revenu Internet mobile/data va exploser, avec un CAGR impressionnant 
+de 27,64%, soulignant l’appétit croissant pour la connectivité et le contenu en ligne. De 443,7 
+millions USD en 2021, il est projeté à atteindre $2.6 milliards 2027, capturant ainsi une part de 
+marché majoritaire de 74%.
+La commission SFM, bien que représentant une fraction plus petite du gâteau global, suit 
+une trajectoire ascendante similaire, avec un CAGR de 23,57%. Cela indique une opportunité 
+croissante pour les services financiers mobiles dans un écosystème numérique en expansion.
+Le revenu global, quant à lui, témoigne de la résilience et de l’adaptabilité du secteur, 
+enregistrant une croissance de 8,57% de CAGR malgré les fluctuations des segments de 
+services. 
+Ce tableau de données illustre non seulement l’évolution du marché mais aussi la nécessité pour 
+les opérateurs de s’adapter et d’innover pour rester pertinents dans un avenir dominé par les 
+données.»
+L’ARPTC offre un aperçu précieux de la dynamique du marché et des tendances de consommation, 
+cruciales pour les décideurs et les investisseurs du secteur des télécommunications.
+
+--- PAGE 53 ---
+53
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Evolution du chiffre d’affaires du marché, Voix vs Data (2023-2027)
+2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 % Var CAGR%
+CA voix $1 285 194 472 $1 450 140 580 $1 138 016 691 -21,5% $1 144 631 840 0,6% $1 093 256 593 -4,5% $874 499 249 -20,0% $763 412 471 -12,7% -10,14%
+ % Voix 74% 71% 59%  52%  43%  30%  23%   
+CA Internet Mobile/
+date $443 696 824 $594 253 745 $774 322 384 30,3% $1 053 078 442 36,0% $1 432 186 681 38,0% $1 976 417 620 30,0% $2 569 342 907 27,0% 27,64%
+Mobile/data % 26% 29% 40%  48%  56%  69%  76%   
+CA commission SFM $6 006 971 $7 914 370 $9 864 360 24,6% $12 823 668 30,0% $16 670 768 30,0% $21 671 999 30,0% $28 173 599 27,0% 23,57%
+Com.SFM Poids % 0,3% 0,4% 0,5%  0,6%  0,7%  0,8%  0,8%   
+CA Global $1 734 898 267 $2 052 308 695 $1 922 203 435 -6,3% $2 210 533 950 15,0% $2 542 114 043 13,0% $2 872 588 868 17,0% $3 360 928 976 12,0% 8,57%
+CA commission 
+SFM 
+$6 006 971 $7 914 370 $9 864 360 24,6% $12 823 668 30,0% $16 670 768 30,0% $21 671 999 30,0% $28 173 599 27,0% 23,57% 
+Com.SFM Poids % 0,3% 0,4% 0,5%   0,6%   0,7%   0,8%   0,8%     
+CA Global $1 734 898 267 $2 052 308 695 $1 922 203 435 -6,3% $2 210 533 950 15,0% $2 542 114 043 13,0% $2 872 588 868 17,0% $3 360 928 976 12,0% 8,57% 
+ 
+ 
+ 
+74%
+71%
+59%
+52%
+43%
+30%
+23%26%
+29%
+40%
+48%
+56%
+69%
+76%
+0,3% 0,4% 0,5% 0,6% 0,7% 0,8% 0,8%
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+70%
+80%
+90%
+2021 2022 2023 2024 2025 2026 2027
+Parts de marché en %
+Evolution en PDM voix vs data (2023-20027)
+ %  Voix Mobile/data % Com.SFM Poids %
+Evolution en PDM voix vs data (2023-2027)
+
+--- PAGE 54 ---
+54
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+• Services Financiers Mobiles en RDC : Trajectoire de Croissance et Perspectives
+La dynamique du marché démontre une croissance impressionnante et constante du chiffre 
+d’affaires des services financiers mobiles (CA SFM) et des commissions payées aux opérateurs 
+télécoms (C.A commission SFM) sur une période de sept ans, de 2021 à 2027. 
+Croissance soutenue : le chiffre d’affaires des SFM et les commissions que les SFM versent aux 
+opérateurs télécoms affichent une croissance annuelle significative, avec un taux de croissance 
+annuel composé (CAGR) respectif de 25,36% et 23,57%.
+Augmentation des commissions : Les commissions payées aux opérateurs télécoms augmentent 
+à un rythme légèrement inférieur à celui des chiffres d’affaires SFM, ce qui indique une 
+efficacité à venir sur une renégociation perpétuelle des termes de commission entre les 
+différents acteurs.
+Projection pour 2024 : Une hausse notable est prévue pour 2024, avec une augmentation 
+de 35,0% pour le chiffre d’affaires des SFM, suggérant une adoption croissante des services 
+financiers mobiles par la population et une diversification des services de transferts, de paiements 
+et un recrutement massif des marchands à travers le pays qui vont accepter progressivement les 
+paiements mobiles.
+Impact potentiel : Cette tendance positive pourrait avoir un impact significatif sur l’économie 
+numérique, la bancarisation et l’inclusion financière en RDC. Si l’Etat congolais met en place 
+des vraies politiques d’accompagnement la croissance projetée pourrait doubler sur les 5 ans 
+à venir. Ce qui permettra de rattraper les pays les plus avancés dans notre région.
+Ces données reflètent l’importance croissante des services financiers mobiles et leur rôle potentiel 
+en tant que moteur de croissance économique dans un avenir proche 
+
+--- PAGE 55 ---
+55
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Evolution du Chiffre d’affaires des Services Financiers Mobiles (2024-2027)
+2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 CAGR%
+CA SFM $182 029 433 $239 829 385 $304 622 396 27,0% 411 240 234 35,0% 555 174 316 32,0% 732 830 097 27,0% 930 694 224 25,36%
+CA commission SFM $6 006 971 $7 914 370 $9 864 360 24,6% $12 823 668 30,0% $16 670 768 30,0% $21 671 999 30,0% $28 173 599 23,57%
+Page 7 | 9 
+ 
+ 
+ 
+$182,03
+$239,83
+$304,62
+$411,24
+$555,17
+$732,83
+$930,69
+$6 $8 $10 $13 $17 $22 $28
+$0
+$100
+$200
+$300
+$400
+$500
+$600
+$700
+$800
+$900
+$1 000
+2021 2022 2023 2024 2025 2026 2027
+Chiffres d'affaires en USD
+Millions
+Evolution du chiffre d'affaires des SFM et des commissions (2023-2027) 
+CA SFM CA comission SFM
+          
+  2021 2022 2023 % Var 2024 % Var 2025 % Var 2026 % Var 2027 CAGR% 
+CA SFM $182 029 433 $239 829 385 $304 622 396 27,0% 411 240 234 35,0% 555 174 316 32,0% 732 830 097 27,0% 930 694 224 25,36% 
+CA commission 
+SFM 
+$6 006 971 $7 914 370 $9 864 360 24,6% $12 823 668 30,0% $16 670 768 30,0% $21 671 999 30,0% $28 173 599 23,57% 
+EVOLUTION DU CHIFFRE D'AFFAIRES DES SERVICES FINANCIERS MOBILES (2024-2027) 
+
+--- PAGE 56 ---
+56
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Evolution de l’ARPU (2023 - 2027)
+• Le revenu data sur le point de surpasser le revenu voix, une première en RDC
+En analysant les prévisions sur l’évolution de l’ARPU en RDC pour les 5 années à venir, on 
+anticipe une tendance qui pourrait redéfinir le paysage des télécommunications dans le pays. 
+D’ici fin 2025, le revenu généré par les services de données est prévu pour dépasser celui de la 
+voix, marquant ainsi un tournant dans l’évolution des services mobiles et un grand changement 
+à venir dans leur business model.
+En effet, les chiffres sont éloquents. L’ARPU, qui se situait à 2,9 USD en 2021 pourrait connaitre 
+une hausse progressive pour atteindre 3,9 USD en 2027. Cette croissance reflète non seulement 
+une amélioration à venir des services, mais aussi une transition vers une consommation accrue 
+des données. 
+Avec l’avènement de la 5G et l’expansion encore plus forte de l’Internet mobile, les utilisateurs 
+se tourneront de plus en plus vers des services numériques gourmands en bande passante, tels 
+que le streaming vidéo, les jeux en ligne et les applications de communication de plus en plus 
+gourmande.
+Cette évolution est également soutenue par la croissance des revenus des commissions 
+reçues des Sociétés Financières Mobiles, qui témoigne de l’adoption massive des services 
+financiers numériques. En somme, l’ARPU en RDC est en passe de devenir un indicateur clé de 
+la transformation numérique du pays, signalant une ère où les données mobiles deviennent le 
+principal vecteur des revenus pour les opérateurs télécoms.
+La RDC se trouve à l’aube d’une révolution numérique certaine qui demande à ce que tous les 
+services de l’Etat puissent accompagner comme il se doit cette nouvelle donne qui entrainera 
+sans faute des questions de sécurité dans les transferts exponentiels de données sensibles à 
+venir.
+
+--- PAGE 57 ---
+57
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Evolution de l’ARPU (2023-2027)
+  2021 2022 2023 2024 2025 2026 2027
+ARPU $ $2,9 $3,3 $2,8 $3,1 $3,3 $3,5 $3,9
+Page 9 | 9 
+ 
+      
+  2021 2022 2023 2024 2025 2026 2027 
+ARPU $ $2,9 $3,3 $2,8 $3,1 $3,3 $3,5 $3,9 
+ 
+ 
+ 
+Evolution de l'ARPU (2023-2027) 
+$2,9
+$3,3
+$2,8
+$3,1
+$3,3
+$3,5
+$3,9
+$0,0
+$0,5
+$1,0
+$1,5
+$2,0
+$2,5
+$3,0
+$3,5
+$4,0
+$4,5
+2021 2022 2023 2024 2025 2026 2027
+ARPU en USD
+Evolution de l'ARPU $ (2023-2024)
+
+--- PAGE 58 ---
+58
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+
+--- PAGE 59 ---
+59
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+ANNEXES
+
+--- PAGE 60 ---
+60
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Tableau synthétique
+Abonnement global 
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 19 529 345 37,2% 22 035 784 39,2% 12,83%
+2 Airtel 13 934 147 26,6% 16 124 105 28,7% 15,72%
+3 Orange 15 169 420 28,9% 14 503 691 25,8% -4,39%
+4 Africell 3 828 030 7,3% 3 604 796 6,4% -5,83%
+Total abonnements 52 460 942 100,0% 56 268 376 100,0% 7,26%
+Abonnement Internet Mobile
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 9 563 420 36,9% 10 669 864 35,6% 11,57%
+2 Airtel 8 000 188 30,8% 9 725 133 32,4% 21,56%
+3 Orange 7 834 303 30,2% 8 814 936 29,4% 12,52%
+4 Africell 537 189 2,1% 774 139 2,6% 44,11%
+Total abonnements 25 935 100 100,0% 29 984 072 100,0% 15,61%
+Abonnement Monnaie Mobile  
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 5 540 856 40,1% 11 505 911 51,9% 107,66%
+2 Airtel 4 419 846 32,0% 6 200 486 27,9% 40,29%
+3 Orange 3 836 881 27,7% 4 443 053 20,0% 15,80%
+4 Africell 28 299 0,2% 34 914 0,2% 23,38%
+Total abonnements 13 827 904 100,0%              22 184 364 100,00%           60,46%
+Chiffre d'affaires Global en USD
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 714 226 428 34,8% 620 853 869 32,30% -13,07%
+2 Airtel 688 083 463 33,5% 689 115 231 35,85% 0,15%
+3 Orange 550 268 470 26,8% 529 118 803 27,53% -3,84%
+4 Africell 99 730 334 4,9% 83 115 533 4,32% -16,66%
+Total 2 052 308 695 100,0% 1 922 203 435 100,00% -6,34%
+Chiffre d’affaires Internet Mobile
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Orange 222 880 601 37,5% 293 803 735 37,9% 31,82%
+2 Airtel 188 626 684 31,7% 239 884 115 31,0% 27,17%
+3 Vodacom 156 877 845 26,4% 213 142 135 27,5% 35,87%
+4 Africell 25 868 615 4,4% 27 492 398 3,6% 6,28%
+Total 594 253 745 100,0% 774 322 384 100,0% 30,30%
+Volume trafic voix (en minute)
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Vodacom 6 047 952 134 36,3% 5 768 138 527 37,9% -4,63%
+2 Airtel 4 671 927 948 28,1% 4 525 803 256 29,7% -3,13%
+3 Orange 4 981 530 689 29,9% 4 353 126 820 28,6% -12,61%
+4 Africell 944 966 769 5,7% 581 021 686 3,8% -38,51%
+Total 16 646 377 540 100,0% 15 228 090 291 100,0% -8,52%
+
+--- PAGE 61 ---
+61
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Volume trafic data (en mégabytes)
+N° Opérateurs 2022 PDM% 2023 PDM% Variation 2022-2023
+1 Airtel 166 738 856 960 34,4% 256 170 544 281 36,4% 53,64%
+2 Orange 165 886 766 865 34,2% 218 444 470 886 31,1% 31,68%
+3 Vodacom 126 752 628 949 26,1% 190 524 446 530 27,1% 50,31%
+4 Africell 25 704 742 840 5,3% 38 183 982 692 5,4% 48,55%
+Total 485 082 995 614 100,0% 703 323 444 387 100,0% 44,99%
+
+--- PAGE 63 ---
+GLOSSAIRE 
+
+--- PAGE 64 ---
+64
+Bilan annuel des indicateurs clés de 
+la téléphonie mobile (2022-2023)
+Indicateurs définis par l’UIT
+Abonnement à la téléphonie mobile : abonnement s’applique à tous les abonnements mobiles 
+cellulaires qui offrent de communications vocales (UIT).
+Abonnement Internet mobile : nombre total d’abonnements mobiles actifs ayant accès au 
+service Internet au moins une fois dans les 90 jours.
+Abonnements Internet mobile ordinaires : il s’agit des abonnements qui souscrivent aux 
+services de données mobiles en même temps que les services de téléphonie sur un même 
+terminal (smartphone) ;
+Abonnements Internet mobile dédiés : il s’agit des abonnements se rapportent aux abonnements 
+à des services large bande mobiles qui permettent l’accès à l’Internet mobile comme un service 
+isolé n’incluant pas les services téléphoniques, à partir des modems/clés USB, ou tout autre 
+appareil informatique. 
+Abonnement monnaie mobile : nombre total d’abonnements actifs aux services permettant 
+d’effectuer des transactions financières depuis un téléphone mobile au moins une fois dans les 
+90 jours.
+ARPU (Average Revenue Per User) : c’est le revenu mensuel moyen qu’un abonnement génère 
+au sein de son réseau sur une période d’un mois.
+MoU (Minutes of Use) : c’est le temps mensuel, exprimé en minutes, qu’un abonnement 
+consacre en moyenne aux communications téléphoniques sur une période d’un mois.
+MBoU (Megabyte of Use) : Nombre des mégabytes moyens par Utilisateur par mois
+Parts de marché : on distingue deux types de parts de marché (en valeur et en volume). La 
+part de marché en valeur est la répartition du poids de chaque opérateur sur la base du revenu 
+total généré par l’ensemble des opérateurs. La part de marché en volume représente le poids de 
+chaque opérateur par rapport au nombre total d’abonnements du marché.
+
+--- PAGE 68 ---
+Autorité de Régulation de la Poste et des
+Télécommunications du Congo
+Siège social :
+Immeuble 11 13, 7ème Niveau, Croisement avenues des Forces Armées et
+Boulevard du 30 juin-Kinshasa-Gombe/RD Congo
+Tél. : +243 821918814
+Site web : www.arptc.gouv.cd
+BP : 3000 KIN I

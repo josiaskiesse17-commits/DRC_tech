@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology & Data Sources — DRC Digital Technology Atlas</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="atlas-container">
+        <header class="atlas-header">
+            <h1>Methodology & Data Sources</h1>
+            <p>How the DRC Digital Technology Atlas was built</p>
+        </header>
+
+        <div class="atlas-body" style="flex-direction: column;">
+            <main class="right-panel" style="flex: 1; padding: 2rem; max-width: 1200px; margin: 0 auto;">
+                <h2>Evidence Register</h2>
+                <p>The atlas is built from a verified evidence register of 66 records drawn from primary sources published by Congolese government bodies, regulators, statistics agencies, universities, telecom operators, and international organizations.</p>
+
+                <h3>Geographic Coverage</h3>
+                <ul>
+                    <li><strong>National level:</strong> 39 indicators covering subscriptions, penetration, mobile internet, mobile money, revenue, traffic, operator market shares, coverage gaps, affordability, ITU IDI, EGDI, WIPO GII, electricity access, fixed infrastructure, and regulation.</li>
+                    <li><strong>Province level:</strong> 6 provinces with verified mobile penetration data (Kinshasa, Haut-Katanga, Nord-Kivu, Lualaba, Tshuapa, Bas-Uele) from ARPTC T4-2025 observatory.</li>
+                    <li><strong>Town level:</strong> 2 towns with verified project locations (Kinshasa — Silikin Village innovation hub; Goma — Tap and Pay fintech).</li>
+                </ul>
+
+                <h3>Verification Status</h3>
+                <ul>
+                    <li><strong>Directly verified:</strong> Full source document downloaded and text extracted.</li>
+                    <li><strong>Secondary-source report:</strong> Figure reported by a secondary outlet citing a primary source; primary document not directly opened.</li>
+                    <li><strong>Unverified:</strong> Source could not be accessed or claim could not be confirmed.</li>
+                </ul>
+
+                <h3>Source-Search Log</h3>
+                <p>19 searches were conducted across Congolese government bodies, regulators, statistics agencies, universities, telecom operators, and international organizations. Three sources could not be accessed:</p>
+                <ul>
+                    <li>ARPTC T2-2026 mobile observatory report (HTTP 404)</li>
+                    <li>ARPTC Internet observatory S2-2023 (HTTP 404)</li>
+                    <li>ITU Dakar UMC presentation (HTML error page)</li>
+                    <li>INS ICT publications (no ICT-specific indicators published; NADA microdata access restricted)</li>
+                </ul>
+
+                <h3>Data Limitations</h3>
+                <ul>
+                    <li><strong>No town-level indicator data:</strong> No source in the register provides town-level digital technology indicators. Town markers show only project locations with verified coordinates.</li>
+                    <li><strong>Fixed broadband data unavailable:</strong> ARPTC S2-2023 internet observatory is inaccessible.</li>
+                    <li><strong>Conflicting figures:</strong> Electricity access figures conflict across sources (21.5% ACP vs ~22.1% World Bank vs 7.4% ARE) — kept separate, not averaged.</li>
+                    <li><strong>Conflicting agent counts:</strong> Mobile money agent counts conflict (4,570 UNCDF vs 722,801 registered BCC) — kept separate, not reconciled.</li>
+                    <li><strong>Subscription ≠ unique people:</strong> Mobile penetration = subscriptions/population. Multiple SIMs per person are common in DRC.</li>
+                </ul>
+
+                <h3>Geographic Data Sources</h3>
+                <table>
+                    <tr><th>Dataset</th><th>Source</th><th>Date/Version</th><th>License</th><th>Use</th></tr>
+                    <tr>
+                        <td>DRC Province Boundaries (ADM1)</td>
+                        <td>geoBoundaries / HDX</td>
+                        <td>2017-2019</td>
+                        <td>ODC-ODbL</td>
+                        <td>Province polygons on map</td>
+                    </tr>
+                    <tr>
+                        <td>DRC Major Cities</td>
+                        <td>HDX / OCHA FISS</td>
+                        <td>2018-09-06</td>
+                        <td>Public Domain / CC0</td>
+                        <td>City reference points (gazetteer)</td>
+                    </tr>
+                    <tr>
+                        <td>OpenStreetMap tiles</td>
+                        <td>OpenStreetMap contributors</td>
+                        <td>Live</td>
+                        <td>ODbL</td>
+                        <td>Basemap</td>
+                    </tr>
+                </table>
+
+                <h2>How to Read This Atlas</h2>
+                <ul>
+                    <li><strong>Province-level data:</strong> Figures apply to the whole province, not individual towns.</li>
+                    <li><strong>Town-level data:</strong> Only shown when the source verifies a specific town location.</li>
+                    <li><strong>Verification:</strong> "Directly verified" = full source document downloaded and read. "Secondary-source" = reported by another outlet citing a primary source.</li>
+                    <li><strong>Denominator:</strong> Subscription-based figures (SIMs) are not the same as unique people. Multiple SIMs per person are common.</li>
+                    <li><strong>Data gaps:</strong> "Not found in the sources searched" means the information was not located — it does not mean it does not exist.</li>
+                </ul>
+
+                <h2>Options Analysis</h2>
+                <p>The <a href="#">options analysis</a> (separate document) identifies 12 evidence-based options for DRC startups, universities, and government institutions. These are hypotheses for further research and piloting — not recommendations or mandates.</p>
+
+                <button onclick="window.location.href='/'">Return to Atlas</button>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
