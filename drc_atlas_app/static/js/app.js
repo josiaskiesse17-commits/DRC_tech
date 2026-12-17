@@ -49,7 +49,6 @@ function initMap() {
     } else {
         showBasemapError('No CARTO basemap API key configured. Set CARTO_BASEMAPS_API_KEY environment variable and restart the app. Get a free key at https://carto.com/basemaps/apikey/');
     }
-}
 
     // Province boundary layer
     provinceLayer = L.geoJson(null, {
@@ -66,13 +65,13 @@ function initMap() {
                 selectProvince(provName);
             });
         }
-    }).addTo(map);
+    });
 
     // Town markers layer
-    townMarkers = L.layerGroup().addTo(map);
+    townMarkers = L.layerGroup();
 
     // City markers layer (reference points only)
-    cityMarkers = L.layerGroup().addTo(map);
+    cityMarkers = L.layerGroup();
 }
 
 async function loadAllData() {
